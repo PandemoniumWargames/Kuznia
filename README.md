@@ -1,4 +1,4 @@
-# Immaterium Builder
+# Legiobuilder
 
 HH 3.0 army list builder
 

@@ -1,7 +1,7 @@
 {
  "id": "./",
- "name": "Immaterium Builder",
- "short_name": "Immaterium",
+ "name": "Legiobuilder",
+ "short_name": "Legiobuilder",
  "description": "Nieoficjalny army builder dla znajomych: rozpiski, karty jednostek i misje.",
  "lang": "pl",
  "start_url": "./",
