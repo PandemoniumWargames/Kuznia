@@ -351,14 +351,17 @@ const allow=(u,x,w)=>!(w.tr&&!on(x,w.tr))&&(!w.war||(/^tylko Archmagos/.test(w.w
 // sojusznicze Mechanicum przy głównym Mechanicum (FAQ z 12.10.2026, str. 4): cechy inne niż w Primary, także w Auxiliary przy sojusznikach
 const meAl=(a,d)=>{const P=prim(a),q=d&&(d.n=='Allied Detachment'?d:byK(a,d.by));return d?.f=='me'&&P.f=='me'&&q?.n=='Allied Detachment'},arcP=a=>[...new Set(inD(a,prim(a)).filter(x=>unit(x.id).f=='me').map(arc).filter(Boolean))];
 const VER=4;let upd=0;
+// dawne przykładowe listy: usuwamy tylko te, których nikt nie zmienił (odcisk: nazwa, limit, detachmenty, oddziały z liczebnością i wyborami)
+const odcisk=a=>[a.id,a.n,a.lim,a.al,a.doc||'',a.md||'',a.zm||0,a.rt||'',a.hh||'',a.d?.length,...a.u.map(x=>[x.id,x.sz,x.v,x.pr||'',x.c||'',x.h||'',(x.o||[]).flat().map((c,i)=>c?i+'x'+c:'').join(''),x.wv?JSON.stringify(x.wv):''].join())].join('|');
+const PROBNE=[
+ 'a1|Synowie Meduzy|3000|Loyalist|||0|||3|iron-hands-iron-father-in-artificer-armour,1,0,,,,,|centurion,1,0,,,,,|iron-hands-morlock-terminator-squad,4,0,,,,,|tactical-squad,10,0,,,,,|contemptor-dreadnought,1,0,,,,0x15x1,',
+ 'a2|Kohorta na próbę|3000|Loyalist|Ultima Pattern Cohort||0|||3|legatine-command-section,5,0,,,,,|line-command-section,5,0,,,,,|companion-section,5,0,,,,,|lasrifle-section,10,0,,,,,|lasrifle-section,20,0,,,,,|dracosan-armoured-transport,1,0,,,,,'];
 const boot=()=>{try{S=JSON.parse(localStorage.getItem(KEY))}catch{}
- if(S&&S.r){if(S.v==3)S.r.forEach(a=>a.u.forEach(x=>{if(/veteran-breacher-squad$/.test(x.id))x.o=[]}));if((S.v||0)<3){S.fav=(S.fav||[]).map(i=>OLD[i]||i);S.r.forEach(a=>{upd=upd||a.u.length;a.u.forEach(x=>{const m=OLD[x.id];if(m){x.id=m;x.o=[]}const u=unit(x.id);if(!u)return;x.v=u.vars[x.v]?x.v:0;x.sz=Math.min(u.max,Math.max(u.min,x.sz));
+ if(S&&S.r){const n=S.r.length;S.r=S.r.filter(a=>!PROBNE.includes(odcisk(a)));if(S.r.length<n&&S.fav?.length==1&&S.fav[0]=='iron-hands-morlock-terminator-squad')S.fav=[];if(S.v==3)S.r.forEach(a=>a.u.forEach(x=>{if(/veteran-breacher-squad$/.test(x.id))x.o=[]}));if((S.v||0)<3){S.fav=(S.fav||[]).map(i=>OLD[i]||i);S.r.forEach(a=>{upd=upd||a.u.length;a.u.forEach(x=>{const m=OLD[x.id];if(m){x.id=m;x.o=[]}const u=unit(x.id);if(!u)return;x.v=u.vars[x.v]?x.v:0;x.sz=Math.min(u.max,Math.max(u.min,x.sz));
    x.o=u.o.map((o,i)=>{const n=o.wybor.map(()=>0),p=x.o[i];if(Array.isArray(p)&&(!o.old||p.length==o.old.length))p.forEach((c,j)=>{const t=o.old?o.old[j]:j;if(t>=0)n[t]=+c||0});return n});
    if(a.d&&x.pr!='Special Assignment'&&x.r!=u.r){x.r=u.r;x.d=''}})})}
   S.r.forEach(a=>{a.u=a.u.filter(x=>unit(x.id));a.u.forEach(x=>{x.o=unit(x.id).o.map((o,i)=>o.wybor.map((_,j)=>+x.o?.[i]?.[j]||0));});if(a.d&&a.u.some(x=>!x.d))settle(a);a.u.forEach(x=>{if(x.h&&!canHet(x))delete x.h;fix(x)})})}
- else{const a=mk('iron-hands-iron-father-in-artificer-armour'),b=mk('iron-hands-morlock-terminator-squad',4),c=mk('tactical-squad'),d=mk('contemptor-dreadnought'),s=mk('companion-section'),l=mk('lasrifle-section',20),t=mk('dracosan-armoured-transport');d.o[0][0]=1;d.o[0][5]=1;
- S={fav:['iron-hands-morlock-terminator-squad'],r:[{id:'a1',n:'Synowie Meduzy',f:'ih',lim:3000,al:'Loyalist',u:[a,mk('centurion'),b,c,d]},{id:'a2',n:'Kohorta na próbę',f:'sa',lim:3000,al:'Loyalist',doc:'Ultima Pattern Cohort',u:[mk('legatine-command-section'),mk('line-command-section'),s,mk('lasrifle-section'),l,t]}]};
- const k=S.r[1];setPrim(k,'Crusade Primary Detachment');k.d.push(newD('Infantry Tercio','sa',k.d[0].k));l.d=t.d=k.d[1].k;l.r='Troops';t.r='Heavy Transport';settle(k)}
+ else S={fav:[],r:[]};
  S.v=VER;S.r.forEach(a=>{if(a.d)return;setPrim(a,DT[a.det]&&LEG(a.f)?a.det:PRIM(a.f));delete a.det;settle(a)});if(S.d&&!S.d.id&&!DT[S.d.det])S.d.det='Crusade Primary Detachment'};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const sum=a=>a.reduce((s,c)=>s+c,0);
