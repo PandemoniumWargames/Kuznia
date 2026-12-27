@@ -1,7 +1,7 @@
 {
  "id": "./",
- "name": "Kuźnia Herezji",
- "short_name": "Kuźnia",
+ "name": "Immaterium Builder",
+ "short_name": "Immaterium",
  "description": "Nieoficjalny army builder dla znajomych: rozpiski, karty jednostek i misje.",
  "lang": "pl",
  "start_url": "./",
