@@ -39,7 +39,7 @@
  "dozer blade": "Trudny teren (Difficult Terrain) nie spowalnia pojazdu.",
  "drakenscale": "Rany od broni Flame, Plasma, Melta i Volkite zawsze mają D 1.",
  "eclipse shield": "Po pierwszym Penetrating Hit w danej turze model ma Shrouded (5+) przeciw kolejnym strzałom.",
- "flare launchers": "Shrouded (5+) przeciw trafieniom z reakcji Intercept.",
+ "flare launchers": "INV 5+ przeciw trafieniom z reakcji Intercept.",
  "flare shield": "Broń nie może użyć Armourbane przeciw temu modelowi.",
  "flesh-knit protocols": "Rytuał, 12\": oddział Lacrymaerta dostaje Quicken (M i I +1) albo Fortify (+1 S i T). Na koniec każdy model dostaje ranę (AP -, D 1), przed którą chroni tylko pancerz.",
  "frenzon": "Hatred na piechotę, kawalerię i Automata oraz Heedless.",

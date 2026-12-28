@@ -4,6 +4,12 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.10.0 (28 grudnia 2026)
+
+- Opisy gambitów i reakcji Solar Auxilia, także kohort przypisanych do legionów
+- Opisy gambitów Mechanicum i reakcji rycerzy Questoris
+- Poprawiony opis flare launchers zgodnie z FAQ
+
 ## 0.9.0 (28 grudnia 2026)
 
 - Ściąga: nowa część o terenie, także w Zone Mortalis
