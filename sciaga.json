@@ -1,0 +1,1073 @@
+{
+ "fazy": [
+  {
+   "id": "start",
+   "n": "Start",
+   "str": 240,
+   "skrot": "Effects",
+   "wstep": "Krótka faza porządkowa na początku tury gracza.",
+   "cz": [
+    {
+     "n": "Effects Sub-Phase",
+     "str": 240,
+     "kroki": [
+      [
+       "Efekty początku tury",
+       "Zaczynają się i kończą wszystkie efekty opisane jako „na początku tury”."
+      ],
+      [
+       "Testy",
+       "Jeśli któryś efekt wymaga testu, zdajesz go teraz. Kolejność wybiera gracz, którego jest tura."
+      ]
+     ],
+     "uwagi": [
+      "Przeciwnik ma od tej chwili swoje punkty reakcji na tę turę."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "movement",
+   "n": "Movement",
+   "str": 242,
+   "skrot": "Reserves, Move, Rout",
+   "wstep": "Najpierw rezerwy, potem ruch oddziałów, na końcu ucieczka tych z Routed.",
+   "cz": [
+    {
+     "n": "Reserves Sub-Phase",
+     "str": 242,
+     "kroki": [
+      [
+       "Reserves Test",
+       "Dla każdego oddziału w Reserves i Aerial Reserves rzuć D6: wchodzi na 3+. Transport i jadący nim oddział mają jeden wspólny test."
+      ],
+      [
+       "Decyzja",
+       "Po udanym teście wprowadzasz oddział albo zostawiasz go w rezerwie. Po nieudanym zostaje."
+      ],
+      [
+       "Wejście",
+       "Postaw pierwszy model przy krawędzi stołu w swojej Deployment Zone i rusz nim. Potem tak samo kolejne, każdy musi skończyć w Unit Coherency. Model, któremu się to nie uda, ginie."
+      ],
+      [
+       "Reakcja przeciwnika",
+       "Gdy cały oddział już stoi, przeciwnik może go ostrzelać.",
+       [
+        "re-intercept"
+       ]
+      ]
+     ],
+     "uwagi": [
+      "Oddział, który wszedł, nie rusza się w Move Sub-Phase, ale może strzelać i szarżować. Liczy się jako poruszony.",
+      "Przy wejściu może użyć Rush, wtedy nie strzela i nie szarżuje.",
+      "W Zone Mortalis najpierw wybierasz Reserves Stratagem."
+     ]
+    },
+    {
+     "n": "Move Sub-Phase",
+     "str": "243–246",
+     "kroki": [
+      [
+       "Wybierz oddział",
+       "Nie ruszy się oddział z Pinned albo Routed, Locked in Combat, z modelem o M 0 lub „-” oraz ten, który właśnie wszedł z rezerw."
+      ],
+      [
+       "Zdecyduj o Rush",
+       "Rush dodaje I do M każdego modelu, ale oddział nie strzela i nie szarżuje w tej turze."
+      ],
+      [
+       "Rusz modele",
+       "Każdy najwyżej o swoje M. Koniec ruchu: w Unit Coherency, co najmniej 1\" od wroga i od sojuszników Locked in Combat, nie w Impassable Terrain i nie na innym modelu."
+      ],
+      [
+       "Teren",
+       "Droga przez Difficult albo Dangerous Terrain zmniejsza M o 2."
+      ],
+      [
+       "Reakcja przeciwnika",
+       "Jeśli kończysz ruch w 12\" od jego oddziału i w jego Line of Sight, może się przesunąć. Gdy pojazd jedzie przez jego oddział, może zaatakować.",
+       [
+        "re-reposition",
+        "re-dog"
+       ]
+      ],
+      [
+       "Następny oddział",
+       "Powtarzaj, aż każdy oddział ruszy się albo zostanie na miejscu."
+      ]
+     ],
+     "uwagi": [
+      "Oddział, w którym żaden model nie zmienił pozycji (obrót w miejscu się nie liczy), jest Stationary.",
+      "Oddział, który nie może skończyć w Unit Coherency, dostaje Suppressed."
+     ]
+    },
+    {
+     "n": "Rout Sub-Phase",
+     "str": 246,
+     "kroki": [
+      [
+       "Fall Back",
+       "Każdy oddział z Routed, który nie jest Locked in Combat (errata), ucieka o I + D6 cali. Jeden rzut na oddział, najkrótszą drogą do swojej krawędzi w Deployment Zone."
+      ],
+      [
+       "Przy krawędzi",
+       "Jeśli któryś model dotknął tej krawędzi, zdaj Leadership Check. Zdany: Routed zmienia się w Suppressed. Niezdany: cały oddział ginie."
+      ]
+     ],
+     "uwagi": [
+      "Ruch zmniejsza teren, a modele zatrzymują się 1\" od wroga."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shooting",
+   "n": "Shooting",
+   "str": 247,
+   "skrot": "Attack, Morale",
+   "wstep": "Oddziały strzelają po kolei, a na końcu fazy zdaje się testy na statusy.",
+   "cz": [
+    {
+     "n": "Attack Sub-Phase",
+     "str": "247–251",
+     "opis": "Nie strzela oddział, który użył Rush, jest Locked in Combat albo jedzie w transporcie.",
+     "kroki": [
+      [
+       "Select Target Unit",
+       "Wybierz jeden wrogi oddział. Nie może być częścią trwającej walki wręcz ani jechać w transporcie."
+      ],
+      [
+       "Check Target",
+       "Strzelają tylko modele, które widzą co najmniej jeden model celu. Przy pojeździe ustal ostrzeliwaną ścianę pancerza."
+      ],
+      [
+       "Declare Weapons",
+       "Każdy model wybiera jedną broń i jeden jej profil, z celem w zasięgu. Pojazd może użyć wszystkich swoich broni, a jeśli podzieli je między kilka celów, strzela jako Snap Shots. Teraz przeciwnik może zadeklarować reakcję.",
+       [
+        "re-returnfire"
+       ]
+      ],
+      [
+       "Set Fire Groups",
+       "Podziel strzały według nazwy broni, jej profilu i BS strzelców."
+      ],
+      [
+       "Select Fire Group",
+       "Wybierz pierwszą grupę. Każdą rozgrywasz w całości przed następną."
+      ],
+      [
+       "Hit Tests",
+       "Tyle kości, ile wynosi suma Firepower. Wynik na trafienie: tabela „Trafienie strzałem” w Ściądze."
+      ],
+      [
+       "Wound Tests",
+       "S broni przeciw T większości modeli celu (przy remisie wyższe). Pojazdy: D6 + S przeciw pancerzowi, równo to Glancing Hit, więcej to Penetrating Hit."
+      ],
+      [
+       "Select Target Model",
+       "Obrońca wybiera, który model dostaje rany, także poza zasięgiem i Line of Sight. Najpierw model już ranny, chyba że to Paragon albo Command (errata)."
+      ],
+      [
+       "Saving Throws",
+       "Na każdą ranę jeden Saving Throw (pancerz, osłona albo Invulnerable), a po nieudanym jeden Damage Mitigation Test. Dotyczy też Glancing Hits (errata). Nieobroniona rana zabiera tyle W albo HP, ile wynosi D broni. Nadmiar przepada."
+      ],
+      [
+       "Next Fire Group",
+       "Wróć do Hit Tests z kolejną grupą."
+      ],
+      [
+       "Remove Casualties",
+       "Zdejmij straty. Za każdy nieobroniony Glancing Hit rzuć na Vehicle Damage Table. Oznacz oddziały, które straciły co najmniej 25% modeli."
+      ]
+     ],
+     "uwagi": [
+      "Armour Save nie działa, gdy AP broni jest równe jego wartości albo niższe. Armour Save nie chroni też przed Penetrating Hit."
+     ]
+    },
+    {
+     "n": "Morale Sub-Phase",
+     "str": 251,
+     "opis": "Check to rzut 2D6: zdany, gdy wynik jest równy cesze albo niższy. Dwie jedynki zawsze zdają, dwie szóstki nigdy.",
+     "kroki": [
+      [
+       "Panic",
+       "Oddział, który w jednym ataku strzeleckim stracił co najmniej 25% modeli, zdaje Leadership Check. Niezdany: Routed."
+      ],
+      [
+       "Out of Coherency",
+       "Oddział, który po stratach nie jest w Unit Coherency, zdaje Cool Check. Niezdany: Suppressed."
+      ],
+      [
+       "Zasady broni",
+       "Testy z zasad takich jak Pinning (X), Suppressive (X), Stun (X) czy Panic (X)."
+      ]
+     ],
+     "uwagi": [
+      "Testy na Routed zdaje się jako pierwsze. Po niezdanym pozostałe się pomija.",
+      "Na ten sam status oddział zdaje w tej fazie tylko jeden test."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "assault",
+   "n": "Assault",
+   "str": 252,
+   "skrot": "Charge, Challenge, Fight, Resolution",
+   "wstep": "Szarże, pojedynki, walka wręcz i jej wynik.",
+   "cz": [
+    {
+     "n": "Charge Sub-Phase",
+     "str": "252–255",
+     "opis": "Nie szarżuje oddział, który użył Rush, ma Pinned albo Routed, jest Locked in Combat albo jedzie w transporcie.",
+     "kroki": [
+      [
+       "Declare Target",
+       "Wybierz wrogi oddział."
+      ],
+      [
+       "Line of Sight i zasięg",
+       "Co najmniej jeden model musi widzieć cel, a najbliższe widzące się modele mogą być najwyżej 12\" od siebie."
+      ],
+      [
+       "Set-up Move",
+       "Nieobowiązkowy ruch prosto do celu, zależny od I + M: 1–6 to 1\", 7–9 to 2\", 10–11 to 3\", 12–13 to 4\", 14–19 to 5\", 20 i więcej to 6\". Kontakt z celem kończy szarżę sukcesem, bez Volley Attacks i Overwatch."
+      ],
+      [
+       "Volley Attacks",
+       "Najpierw szarżujący, potem cel: strzał tylko z broni z cechą Assault, jako Snap Shots, bez nakładania statusów. Teraz przeciwnik może zareagować.",
+       [
+        "re-overwatch",
+        "re-evade"
+       ]
+      ],
+      [
+       "Charge Move",
+       "Rzuć 2 kośćmi i zostaw wyższą. Wynik równy odległości do celu albo większy: szarża udana, modele ruszają się najwyżej o ten wynik i wchodzą w kontakt. Mniejszy: nikt się nie rusza, a oddział zdaje Cool Check. Niezdany daje Stunned."
+      ]
+     ],
+     "uwagi": [
+      "Disordered Charge: bez Set-up Move, bez Volley Attack szarżującego i bez premii za szarżę. Dotyczy oddziału ze Stunned albo Suppressed oraz takiego, który w tej turze wysiadł z transportu.",
+      "Difficult Terrain nie skraca Set-up Move ani Charge Move. Dangerous Terrain Tests zdaje się normalnie."
+     ]
+    },
+    {
+     "n": "Challenge Sub-Phase",
+     "str": "256–261",
+     "opis": "Udział biorą modele Paragon (errata), Command i Champion, bez Routed, w walce, w której obie strony mają taki model.",
+     "kroki": [
+      [
+       "Declare Challenge",
+       "Gracz, którego jest tura, w każdej walce rzuca wyzwanie albo rezygnuje. Jeśli wróg może je przyjąć, ale odmawia, wybrany jego model dostaje Disgraced: WS i LD o połowę mniejsze do końca fazy.",
+       [
+        "re-heroic"
+       ]
+      ],
+      [
+       "Face-Off",
+       "Obaj wybierają po jednym gambicie. W pierwszej rundzie pierwszy wybiera Challenger, w następnych gracz z Challenge Advantage.",
+       [
+        "gambity"
+       ]
+      ],
+      [
+       "Focus",
+       "Wybierzcie broń, najpierw gracz, którego tura nie trwa. Potem każdy rzuca D6 i dodaje Combat Initiative. Modyfikatory: Light +1, Heavy -1, -1 za każdą straconą W, Duellist’s Edge (X) +X, Outside Support +1 za każde 5 Twoich modeli Engaged w tej walce (+2 za każde rozpoczęte 5, gdy wróg ma w niej tylko model z Challenge). Wyższy wynik daje Challenge Advantage. Remis: powtórka."
+      ],
+      [
+       "Strike",
+       "Model z Challenge Advantage atakuje pierwszy i ma +1 A. Potem, jeśli przeżyje, atakuje drugi."
+      ],
+      [
+       "Glory",
+       "Zabicie przeciwnika daje tyle Combat Resolution, ile miał bazowo W, i +1 za Paragona albo Command. Jeśli obaj żyją, gracz z Challenge Advantage wybiera: kolejna runda od Face-Off albo koniec. Przy końcu wygrywa ten, kto zadał więcej ran, i dostaje tyle punktów, ile ich zadał."
+      ]
+     ],
+     "uwagi": [
+      "Modele z Challenge nie walczą już w Fight Sub-Phase. Wracają do oddziałów na początku Resolution.",
+      "Zginęli obaj albo zadali tyle samo ran: remis bez punktów (errata)."
+     ]
+    },
+    {
+     "n": "Fight Sub-Phase",
+     "str": "262–270",
+     "opis": "Gracz, którego jest tura, wybiera kolejność walk. W każdej rozgrywa się jedną rundę.",
+     "kroki": [
+      [
+       "Determine Combat Units",
+       "Ustal, które oddziały są ze sobą w kontakcie. Razem tworzą jedną walkę."
+      ],
+      [
+       "Declare Weapons",
+       "Każdy model wybiera jedną broń do walki wręcz. Najpierw gracz, którego tura nie trwa. Combat Initiative to I modelu z modyfikatorem broni, a przy dowolnym statusie zawsze 1."
+      ],
+      [
+       "Initiative Steps",
+       "Zacznij od najwyższego Combat Initiative i schodź w dół. Model zabity przed swoim krokiem już nie atakuje.",
+       [
+        "initstep"
+       ]
+      ],
+      [
+       "Final Pile-in",
+       "Modele z tej walki, które nie stykają się z wrogiem, ruszają się do niego o swoje I."
+      ]
+     ]
+    },
+    {
+     "n": "Resolution Sub-Phase",
+     "str": "271–273",
+     "kroki": [
+      [
+       "Combat Resolution",
+       "Policz punkty: 1 za każdy wrogi model zabity w Fight Sub-Phase, 1 za przewagę liczby modeli w tej walce, do tego punkty z Challenge, ekwipunku i zasad."
+      ],
+      [
+       "Declare Winner",
+       "Wygrywa wyższa suma. Przy remisie przejdź od razu do Aftermath."
+      ],
+      [
+       "Panic Check",
+       "Przegrany zdaje jeden Leadership Check za całą walkę. LD jest niższe o różnicę punktów (errata). Można użyć LD modelu Command albo Sergeant. Niezdany: wszystkie jego oddziały w tej walce dostają Routed."
+      ],
+      [
+       "Aftermath",
+       "Najpierw przegrany, potem zwycięzca wybiera opcję dla każdego swojego oddziału. Przy remisie kolejność ustala gracz, którego jest tura.",
+       [
+        "aftermath"
+       ]
+      ]
+     ],
+     "uwagi": [
+      "Massacre: jeśli w walce zginęli wszyscy przeciwnicy, ocalałe oddziały od razu robią Consolidate."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "n": "End",
+   "str": 274,
+   "skrot": "Effects, Statuses, Victory",
+   "wstep": "Koniec tury gracza. Po drugiej turze gracza kończy się Battle Turn.",
+   "cz": [
+    {
+     "n": "Effects Sub-Phase",
+     "str": 274,
+     "kroki": [
+      [
+       "Efekty końca tury",
+       "Zaczynają się i kończą efekty opisane jako „na koniec tury”."
+      ],
+      [
+       "Punkty reakcji",
+       "Przeciwnik traci niewykorzystane punkty reakcji."
+      ]
+     ]
+    },
+    {
+     "n": "Statuses Sub-Phase",
+     "str": "274 i 201",
+     "opis": "Dotyczy tylko oddziałów gracza, którego jest tura.",
+     "kroki": [
+      [
+       "Pinned, Suppressed, Stunned",
+       "Cool Check osobno dla każdego statusu. Zdany usuwa status."
+      ],
+      [
+       "Routed",
+       "Leadership Check. Zdany usuwa Routed."
+      ],
+      [
+       "Pojazdy",
+       "Zamiast testu cechy jeden Repair Test na pojazd: 6 na D6 usuwa jeden status."
+      ]
+     ]
+    },
+    {
+     "n": "Victory Sub-Phase",
+     "str": 274,
+     "kroki": [
+      [
+       "Punkty zwycięstwa",
+       "Gracz, którego jest tura, zdobywa VP za to, co opisuje misja, na przykład za kontrolowane objective markery."
+      ]
+     ],
+     "uwagi": [
+      "Oddział z dowolnym statusem nie kontroluje objective markera."
+     ]
+    }
+   ]
+  }
+ ],
+ "wpisy": {
+  "re-ogolne": {
+   "n": "Zasady wspólne",
+   "str": "204–205",
+   "skrot": "Kto i ile razy może reagować.",
+   "pola": [],
+   "kroki": [
+    [
+     "Kto reaguje",
+     "Tylko gracz, którego tura właśnie nie trwa (Reactive Player)."
+    ],
+    [
+     "Punkty reakcji",
+     "1 w każdej turze przeciwnika. Do tego zależnie od limitu bitwy: do 1500 pkt nic, 1501–3500 pkt +1, 3501–5000 pkt +2, powyżej 5000 pkt +3. Zasady armii mogą dodać kolejne."
+    ],
+    [
+     "Koszt",
+     "Reakcja kosztuje 1 punkt, płacony przy deklaracji. Niewykorzystane punkty przepadają na koniec tury."
+    ],
+    [
+     "Limit",
+     "Ten sam oddział reaguje najwyżej raz na turę. Kilka różnych oddziałów może zareagować na jedno działanie wroga, każdy za swój punkt (FAQ)."
+    ],
+    [
+     "Kto nie może",
+     "Oddział ze Stunned albo Routed oraz Locked in Combat."
+    ]
+   ],
+   "uwagi": [
+    "Strzelanie w reakcji: potrzebne Line of Sight (także dla Barrage), oddział liczy się jako Stationary, a pojazdy strzelają tylko z Defensive Weapons (S 6 lub mniej albo broń tak oznaczona).",
+    "Trafienia z takiego strzelania nie wymuszają testów i nie nakładają statusów.",
+    "Reakcji z ruchem o wartość I nie użyje oddział, w którym jakiś model nie ma I albo ma I 0, czyli większość pojazdów. Liczy się bazowe I, a Difficult Terrain nie spowalnia."
+   ]
+  },
+  "re-reposition": {
+   "n": "Reposition",
+   "str": 206,
+   "skrot": "Movement: wróg kończy ruch w 12\" i jest widoczny, więc Twój oddział rusza się o I.",
+   "pola": [
+    [
+     "Kiedy",
+     "Faza Movement. Wrogi oddział kończy ruch w 12\" od Twojego oddziału i w jego Line of Sight."
+    ],
+    [
+     "Kto",
+     "Jeden Twój oddział, który jest w 12\" od tego wroga i go widzi."
+    ]
+   ],
+   "kroki": [
+    [
+     "Wróg kończy ruch",
+     "Najpierw przeciwnik rozgrywa do końca ruch tego oddziału."
+    ],
+    [
+     "Twój ruch",
+     "Każdy model może ruszyć się o tyle cali, ile wynosi jego bazowe I."
+    ],
+    [
+     "Dalej",
+     "Przeciwnik wraca do swojej fazy Movement."
+    ]
+   ],
+   "uwagi": [
+    "Bez Rush. Nie zadziała na oddział, który wszedł przez Deep Strike."
+   ]
+  },
+  "re-returnfire": {
+   "n": "Return Fire",
+   "str": 206,
+   "skrot": "Shooting: ostrzelany oddział odpowiada ogniem, zanim zdejmie straty.",
+   "pola": [
+    [
+     "Kiedy",
+     "Faza Shooting. Deklarujesz w kroku 3 (Declare Weapons) ataku przeciwnika."
+    ],
+    [
+     "Kto",
+     "Tylko oddział, który jest celem tego ataku. Strzela tylko do oddziału, który go zaatakował."
+    ]
+   ],
+   "kroki": [
+    [
+     "Atak wroga",
+     "Rozegraj go normalnie aż do kroku 11, ale nie zdejmuj jeszcze strat."
+    ],
+    [
+     "Twój ostrzał",
+     "Strzelasz całym oddziałem, także modelami, którym zostało 0 W."
+    ],
+    [
+     "Straty",
+     "Zdejmij straty wroga, a potem dokończ krok 11 jego ataku."
+    ]
+   ],
+   "uwagi": [
+    "Pojazdy odpowiadają tylko z Defensive Weapons."
+   ]
+  },
+  "re-overwatch": {
+   "n": "Overwatch",
+   "str": 207,
+   "skrot": "Assault: przeciw szarży strzelasz z każdej broni i na pełnym BS.",
+   "pola": [
+    [
+     "Kiedy",
+     "Faza Assault. Krok 4 szarży przeciwnika (Volley Attacks)."
+    ],
+    [
+     "Kto",
+     "Oddział, który jest celem szarży. Strzela tylko do szarżującego oddziału."
+    ]
+   ],
+   "kroki": [
+    [
+     "Volley wroga",
+     "Najpierw przeciwnik rozgrywa swój Volley Attack, jeśli chce."
+    ],
+    [
+     "Twój ostrzał",
+     "Zamiast własnego Volley Attack strzelasz z dowolnej broni strzeleckiej i na pełnym BS, nie jako Snap Shots. Wróg nie może użyć Cover Save ani Shrouded."
+    ],
+    [
+     "Szarża",
+     "Jeśli obie strony przetrwały, przeciwnik przechodzi do rzutu na szarżę."
+    ]
+   ],
+   "uwagi": [
+    "Nie zadeklarujesz jej, gdy wróg wszedł w kontakt już w Set-up Move albo gdy Twój oddział jest Locked in Combat."
+   ]
+  },
+  "re-dog": {
+   "n": "Death or Glory",
+   "str": 208,
+   "skrot": "Pojazd przejeżdża przez Twój oddział: jeden model próbuje go zatrzymać.",
+   "pola": [
+    [
+     "Kiedy",
+     "Pojazd przeciwnika przejeżdża przez Twój oddział."
+    ],
+    [
+     "Kto",
+     "Oddział, przez który jedzie pojazd. Atakuje jeden wybrany model, nie musi stykać się z pojazdem. Sam nie może być pojazdem."
+    ]
+   ],
+   "kroki": [
+    [
+     "Stop",
+     "Pojazd zatrzymuje się na chwilę w kontakcie z oddziałem."
+    ],
+    [
+     "Atak",
+     "Wybierz broń strzelecką (tyle ataków, ile jej Firepower) albo do walki wręcz (A modelu z modyfikatorem broni). Wszystkie ataki trafiają automatycznie, przeciw Front Armour."
+    ],
+    [
+     "Udało się",
+     "Pojazd zniszczony albo z Pinned: Twój model przeżywa. Zniszczony pojazd nie zadaje też trafień za przejazd."
+    ],
+    [
+     "Nie udało się",
+     "Twój model ginie bez żadnych rzutów obronnych, a pojazd jedzie dalej i zadaje trafienia za przejazd."
+    ]
+   ],
+   "uwagi": [
+    "Flyer nigdy nie jest celem tej reakcji (errata)."
+   ]
+  },
+  "re-intercept": {
+   "n": "Intercept",
+   "str": 208,
+   "skrot": "Wróg wchodzi z rezerw: strzelasz do niego jako Snap Shots.",
+   "pola": [
+    [
+     "Kiedy",
+     "Wrogi oddział wchodzi z Reserves albo Aerial Reserves. Deklarujesz, gdy stoi już ostatni jego model i wykonał ruch przysługujący przy wejściu (errata)."
+    ],
+    [
+     "Kto",
+     "Jeden Twój oddział, który widzi co najmniej jeden model wchodzącego oddziału."
+    ]
+   ],
+   "kroki": [
+    [
+     "Ostrzał",
+     "Strzelasz tylko do wchodzącego oddziału. Wszystkie strzały to Snap Shots, a pojazdy używają tylko Defensive Weapons."
+    ]
+   ],
+   "uwagi": []
+  },
+  "re-evade": {
+   "n": "Evade",
+   "str": 209,
+   "skrot": "Assault: lekki oddział odskakuje przed szarżą o I.",
+   "pola": [
+    [
+     "Kiedy",
+     "Faza Assault. Koniec kroku 4 szarży, po wszystkich Volley Attacks."
+    ],
+    [
+     "Kto",
+     "Szarżowany oddział złożony w całości z modeli Light albo Cavalry."
+    ]
+   ],
+   "kroki": [
+    [
+     "Ruch",
+     "Każdy model może ruszyć się o tyle cali, ile wynosi jego I. Musi skończyć w Unit Coherency."
+    ],
+    [
+     "Sprawdź zasięg",
+     "Jeśli wszystkie modele są poza maksymalnym zasięgiem szarży wroga, szarża się nie udaje. W przeciwnym razie trwa normalnie."
+    ]
+   ],
+   "uwagi": []
+  },
+  "re-nullify": {
+   "n": "Nullify",
+   "str": 209,
+   "skrot": "Nieudany Resistance Check: psyker jeszcze raz próbuje zatrzymać Psychic Curse.",
+   "pola": [
+    [
+     "Kiedy",
+     "Nie zdasz Resistance Check przeciw Psychic Curse przeciwnika."
+    ],
+    [
+     "Kto",
+     "Twój model z cechą Psyker, który widzi model z oddziału będącego celem albo model rzucający moc (Focus)."
+    ]
+   ],
+   "kroki": [
+    [
+     "Modyfikator",
+     "WP Twojego psykera minus WP Focusa. Może wyjść ujemny."
+    ],
+    [
+     "Willpower Check",
+     "Zdajesz go psykerem, a modyfikator nakładasz na wynik rzutu."
+    ],
+    [
+     "Skutek",
+     "Zdany: moc nie działa i nie można jej powtórzyć w tej turze. Niezdany: działa normalnie."
+    ]
+   ],
+   "uwagi": [
+    "To jednocześnie Advanced Reaction i Psychic Reaction."
+   ]
+  },
+  "re-heroic": {
+   "n": "Heroic Intervention",
+   "str": 210,
+   "skrot": "Assault: rzucasz Challenge, gdy przeciwnik z niego rezygnuje.",
+   "pola": [
+    [
+     "Kiedy",
+     "Faza Assault, Challenge Sub-Phase. Przeciwnik wybiera walkę i nie rzuca w niej Challenge."
+    ],
+    [
+     "Kto",
+     "Twój model z tej samej walki, który może brać udział w Challenge."
+    ]
+   ],
+   "kroki": [
+    [
+     "Wyzwanie",
+     "Wskazujesz swój model jako Challenger."
+    ],
+    [
+     "Odpowiedź",
+     "Przeciwnik może wystawić swój uprawniony model. Wtedy Challenge toczy się normalnie."
+    ],
+    [
+     "Odmowa",
+     "Jeśli mógł, ale nie chciał, wybierasz jeden z jego uprawnionych modeli: dostaje Disgraced (WS i LD o połowę mniejsze do końca fazy Assault)."
+    ],
+    [
+     "Nie ma kto odpowiedzieć",
+     "Challenge się nie odbywa i nie dostajesz za niego punktów Combat Resolution."
+    ]
+   ],
+   "uwagi": []
+  },
+  "gambity": {
+   "n": "Gambity podstawowe",
+   "str": 258,
+   "skrot": "Dziewięć opcji dla każdego modelu w Challenge.",
+   "pola": [],
+   "kroki": [
+    [
+     "Seize the Initiative",
+     "W Focus rzucasz dodatkową kością i odrzucasz najniższą."
+    ],
+    [
+     "Flurry of Blows",
+     "+D3 do A, ale wszystkie Twoje trafienia mają D 1 i nic tego nie zmieni."
+    ],
+    [
+     "Test the Foe",
+     "Bez premii teraz. Jeśli przeżyjesz, automatycznie masz Challenge Advantage od początku następnego Face-Off (errata)."
+    ],
+    [
+     "Guard Up",
+     "+1 do WS, ale tylko 1 atak. Każde pudło wroga daje +1 do Twojego następnego Focus Roll."
+    ],
+    [
+     "Taunt and Bait",
+     "Twoje WS i A spadają do wartości wroga (gdy są równe, o 1). Jeśli wygrasz Challenge, +1 Combat Resolution za każde użycie tego gambitu."
+    ],
+    [
+     "Grandstand",
+     "W Focus rzucasz dodatkową kością i odrzucasz najwyższą, bez Outside Support. W Strike dodajesz do A premię, którą dałoby Outside Support."
+    ],
+    [
+     "Feint and Riposte",
+     "Tylko dla wybierającego jako pierwszy. Wskaż jeden inny gambit: przeciwnik nie może go teraz wybrać."
+    ],
+    [
+     "Withdraw",
+     "Tylko 1 atak. Jeśli przeżyjesz, w Glory możesz zakończyć Challenge bez punktów dla obu stron."
+    ],
+    [
+     "Finishing Blow",
+     "W Focus rzucasz dodatkową kością i odrzucasz najwyższą. W Strike +1 do S i D trafień."
+    ]
+   ],
+   "uwagi": [
+    "W jednym Face-Off obaj gracze nie mogą wybrać tego samego gambitu."
+   ]
+  },
+  "aftermath": {
+   "n": "Opcje Aftermath",
+   "str": 273,
+   "skrot": "Hold, Disengage, Fall Back, Gun Down, Pursue, Consolidate.",
+   "pola": [],
+   "kroki": [
+    [
+     "Hold",
+     "Każdy model robi Pile-in o swoje I. Jeśli jest kontakt, walka trwa dalej."
+    ],
+    [
+     "Disengage",
+     "Tylko dla przegranego. Ruch o M od wroga, można przejść przez modele z tej walki, na koniec więcej niż 2\" od wrogów, którzy w niej zostają. Utrata Unit Coherency albo kontakt z wrogiem na końcu ruchu daje Routed."
+    ],
+    [
+     "Fall Back",
+     "Oddział dostaje Routed i od razu ucieka o I + D6 cali w stronę swojej krawędzi. Obowiązkowe dla oddziału z Routed."
+    ],
+    [
+     "Gun Down",
+     "Ostrzał jednego oddziału, który zrobił Fall Back z tej walki: tylko z broni z cechą Assault. Liczy się jak Volley Attack."
+    ],
+    [
+     "Pursue",
+     "Ruch o I + D6 cali prosto w stronę najbliższego uciekającego. Kontakt liczy się jako udana szarża."
+    ],
+    [
+     "Consolidate",
+     "Ruch o I cali w dowolną stronę. Koniec w Unit Coherency i co najmniej 2\" od wroga."
+    ]
+   ],
+   "uwagi": [
+    "Gun Down, Pursue i Consolidate ma tylko zwycięzca, gdy wszyscy wrogowie z tej walki robią Fall Back albo Disengage. Przeciw Disengage nie działają Gun Down ani Pursue (FAQ).",
+    "Pinned: bez Pursue i Disengage."
+   ]
+  },
+  "initstep": {
+   "n": "Jeden Initiative Step krok po kroku",
+   "str": "266–270",
+   "skrot": "Od wskazania walczących do zdjęcia strat.",
+   "pola": [],
+   "kroki": [
+    [
+     "Wskaż walczących",
+     "Modele, których Combat Initiative jest równe numerowi kroku."
+    ],
+    [
+     "Pile-in",
+     "Walczący bez kontaktu z wrogiem ruszają się do niego o swoje I. Najpierw gracz, którego jest tura."
+    ],
+    [
+     "Kto jest Engaged",
+     "Atakuje model w kontakcie z wrogiem albo w 2\" od modelu z własnego oddziału, który jest w kontakcie."
+    ],
+    [
+     "Strike Groups",
+     "Podziel ataki według broni, jej profilu, WS atakujących i atakowanego oddziału."
+    ],
+    [
+     "Trafienie",
+     "Twoje WS przeciw WS większości modeli celu. Przy remisie liczy się wyższe."
+    ],
+    [
+     "Zranienie",
+     "S przeciw T większości modeli celu. Pojazdy: D6 + S przeciw Rear Armour."
+    ],
+    [
+     "Wybór celu",
+     "Obrońca wybiera model. Najpierw ranny, chyba że ma Command."
+    ],
+    [
+     "Obrona",
+     "Jeden Saving Throw i jeden Damage Mitigation Test na każdą ranę. Cover Save nie działa w walce wręcz."
+    ],
+    [
+     "Następna grupa",
+     "Powtórz wybór celu i obronę dla kolejnych Strike Groups."
+    ],
+    [
+     "Zdejmij straty",
+     "Rzuć też na Vehicle Damage Table za każdy Glancing Hit. Zapamiętaj liczbę zabitych do Combat Resolution."
+    ]
+   ],
+   "uwagi": []
+  },
+  "zm-ogolne": {
+   "n": "Reserves w Zone Mortalis",
+   "str": 14,
+   "skrot": "Przed każdym testem wybierasz jeden Reserves Stratagem.",
+   "pola": [],
+   "kroki": [
+    [
+     "Wybierz Stratagem",
+     "Osobno dla każdego oddziału w Reserves i na nowo w każdej turze."
+    ],
+    [
+     "Rzuć D6",
+     "Wynik Stratagemu zastępuje zwykłe 3+. Udany test: możesz wprowadzić oddział od razu albo zostawić go w Reserves."
+    ],
+    [
+     "Wejście",
+     "Modele wchodzą w miejscu, które podaje Stratagem."
+    ]
+   ],
+   "uwagi": [
+    "Zwykłe Deep Strike i Outflank tu nie działają. Liczą się tylko tam, gdzie Stratagem o nich wspomina.",
+    "Oddział, który wszedł, nie rusza się już w Move Sub-Phase, ale może strzelać. Może też szarżować, jeśli Stratagem tego nie zabrania."
+   ]
+  },
+  "zm-reinforcements": {
+   "n": "Reinforcements",
+   "str": 14,
+   "skrot": "3+. Wejście z własnej krawędzi, bez kar.",
+   "pola": [
+    [
+     "Kto",
+     "Każdy oddział w Reserves."
+    ],
+    [
+     "Test",
+     "3+. Bez modyfikatorów."
+    ],
+    [
+     "Wejście",
+     "Dowolny punkt Twojej krawędzi."
+    ],
+    [
+     "Szarża w tej turze",
+     "Tak."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "zm-forcedmarch": {
+   "n": "Forced March",
+   "str": 14,
+   "skrot": "2+. Własna krawędź, ale grozi Pinned.",
+   "pola": [
+    [
+     "Kto",
+     "Każdy oddział w Reserves."
+    ],
+    [
+     "Test",
+     "2+. -1 do wyniku, jeśli w oddziale jest model Heavy."
+    ],
+    [
+     "Wejście",
+     "Dowolny punkt Twojej krawędzi. Po ustawieniu wszystkich modeli oddział zdaje Willpower Check: niezdany daje Pinned."
+    ],
+    [
+     "Szarża w tej turze",
+     "Tak, jeśli oddział nie dostał Pinned."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "zm-encirclement": {
+   "n": "Encirclement",
+   "str": 14,
+   "skrot": "4+. Wejście z krawędzi przeciwnika.",
+   "pola": [
+    [
+     "Kto",
+     "Każdy oddział w Reserves."
+    ],
+    [
+     "Test",
+     "4+. -1 do wyniku, jeśli w oddziale jest model Heavy."
+    ],
+    [
+     "Wejście",
+     "Dowolny punkt krawędzi przeciwnika."
+    ],
+    [
+     "Szarża w tej turze",
+     "Nie."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "zm-flankingforce": {
+   "n": "Flanking Force",
+   "str": 15,
+   "skrot": "4+. Wejście z bocznej krawędzi.",
+   "pola": [
+    [
+     "Kto",
+     "Każdy oddział w Reserves."
+    ],
+    [
+     "Test",
+     "4+. +1 do wyniku, jeśli wszystkie modele mają Outflank. -1, jeśli w oddziale jest model Heavy."
+    ],
+    [
+     "Wejście",
+     "Dowolny punkt jednej z bocznych krawędzi, czyli ani A, ani B."
+    ],
+    [
+     "Szarża w tej turze",
+     "Nie."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "zm-teleportstrike": {
+   "n": "Teleport Strike",
+   "str": 15,
+   "skrot": "3+. Wejście w dowolnym miejscu, ale 1 na kości niszczy oddział.",
+   "pola": [
+    [
+     "Kto",
+     "Oddział, w którym wszystkie modele to Infantry z Deep Strike, a żaden nie ma Antigrav."
+    ],
+    [
+     "Test",
+     "3+. Bez modyfikatorów. Naturalne 1 to Teleport Strike Mishap: oddział jest zniszczony i nikt nie dostaje za to VP."
+    ],
+    [
+     "Wejście",
+     "Jak przy Deep Strike (Rulebook, str. 328): pierwszy model gdziekolwiek, co najmniej 1\" od wroga, krawędzi i Impassable Terrain. Pozostałe w Unit Coherency i w 6\" od niego."
+    ],
+    [
+     "Szarża w tej turze",
+     "Nie."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": [
+    "W turze wejścia nie zdaje się Dangerous Terrain Tests za ustawienie w takim terenie.",
+    "Deep Strike daje całemu oddziałowi Prime Advantage Teleport Transponders (str. 15)."
+   ]
+  },
+  "zm-masselevator": {
+   "n": "Mass Elevator",
+   "str": 15,
+   "skrot": "3+. Tylko w misji Nexus of Ruin i tam obowiązkowy.",
+   "pola": [
+    [
+     "Kto",
+     "W misji Nexus of Ruin każdy oddział w Reserves. Obaj gracze mogą tam wybrać tylko ten Stratagem."
+    ],
+    [
+     "Test",
+     "3+. Bez modyfikatorów."
+    ],
+    [
+     "Wejście",
+     "Dowolny punkt Elevator Platform."
+    ],
+    [
+     "Szarża w tej turze",
+     "Tak."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "zm-takecover": {
+   "n": "Reakcja: Take Cover",
+   "str": "",
+   "skrot": "Shooting: ostrzelany oddział rusza się o D6 i dostaje Shrouded (6+).",
+   "pola": [
+    [
+     "Kiedy",
+     "Krok 1 ataku strzeleckiego przeciwnika. Kosztuje 1 punkt reakcji."
+    ],
+    [
+     "Kto",
+     "Oddział, który jest celem ataku."
+    ]
+   ],
+   "kroki": [
+    [
+     "Ruch",
+     "Rzuć D6. Każdy model może ruszyć się o tyle cali."
+    ],
+    [
+     "Osłona",
+     "Do końca tego ataku oddział ma Shrouded (6+)."
+    ],
+    [
+     "Atak trwa",
+     "Przeciwnik wraca do kroku 2 i od nowa sprawdza Line of Sight i zasięg."
+    ]
+   ],
+   "uwagi": []
+  },
+  "zm-bypass": {
+   "n": "Reakcja: Bypass Cogitator",
+   "str": "",
+   "skrot": "Movement: model z Battlesmith (X) otwiera i zamyka drzwi.",
+   "pola": [
+    [
+     "Kiedy",
+     "Wrogi oddział kończy ruch dalej niż 8\" od Twojego modelu z Battlesmith (X). Kosztuje 1 punkt reakcji."
+    ],
+    [
+     "Kto",
+     "Oddział z modelem z Battlesmith (X), jeśli w 8\" od niego nie ma żadnego wroga."
+    ]
+   ],
+   "kroki": [
+    [
+     "Wybierz drzwi",
+     "Najwyżej tyle, ile wynosi wartość Battlesmith jednego modelu."
+    ],
+    [
+     "Intelligence Check",
+     "Osobno dla każdych drzwi, po kolei. Zdany: otwarte się zamykają, a zamknięte otwierają. Niezdany: nic się nie dzieje."
+    ]
+   ],
+   "uwagi": []
+  }
+ },
+ "reakcje": [
+  "re-ogolne",
+  "re-reposition",
+  "re-returnfire",
+  "re-overwatch"
+ ],
+ "zaawansowane": [
+  "re-dog",
+  "re-intercept",
+  "re-evade",
+  "re-nullify",
+  "re-heroic"
+ ],
+ "zm": [
+  "zm-ogolne",
+  "zm-reinforcements",
+  "zm-forcedmarch",
+  "zm-encirclement",
+  "zm-flankingforce",
+  "zm-teleportstrike",
+  "zm-masselevator",
+  "zm-takecover",
+  "zm-bypass"
+ ]
+}
