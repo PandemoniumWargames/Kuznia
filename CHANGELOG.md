@@ -1,0 +1,43 @@
+# Lista zmian
+
+Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym drukiem obok nazwy Legiobuilder. Podaj go, gdy zgłaszasz błąd.
+
+Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
+
+## 0.6.0 (28 grudnia 2026)
+
+- Numer wersji widoczny w aplikacji
+- Publiczna lista zmian
+
+## 0.5.0 (28 grudnia 2026)
+
+- Rozbudowana Ściąga: fazy tury krok po kroku, reakcje i gambity
+- Czytelniejsze karty jednostek, z liczbą sztuk broni
+- Więcej opisów zasad, z konkretnymi liczbami
+- Poprawki zasad kilku postaci i oddziałów
+
+## 0.4.0 (28 grudnia 2026)
+
+- Invulnerable Save jako tarcza przy statystykach
+- Uporządkowane karty Mechanicum
+- Kuźnia: własna broń, wyposażenie i artefakty
+- Dokładniejsze sprawdzanie poprawności armii
+- Aplikacja zajmuje mniej miejsca w telefonie
+
+## 0.3.0 (27 grudnia 2026)
+
+- Widok bitewny: cała armia do podglądu podczas gry
+- Kuźnia (test): własne postacie z szacowaną liczbą punktów
+- Podpowiedzi nazw armii pasujących do frakcji
+
+## 0.2.0 (27 grudnia 2026)
+
+- Nowa nazwa: Legiobuilder
+- Premie i kary do statystyk zaznaczone kolorami
+- Wybór broni, którą model oddaje przy zamianie
+- Jednostki Loyalist i Traitor dostępne tylko po swojej stronie
+
+## 0.1.0 (27 grudnia 2026)
+
+- Pierwsza publiczna wersja: układanie armii, karty jednostek, misje i Ściąga
+- Instalacja na telefonie i działanie bez internetu

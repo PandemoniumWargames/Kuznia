@@ -1050,7 +1050,7 @@ const route=()=>location.hash.slice(1)||'baza';
 let cur='',prev='',parent='';
 const go=h=>{if(route()==h)render();else location.hash=h};
 const ctx=()=>{const [,a,k]=route().split('-');const A=S.r.find(x=>x.id==a);return{A,D:A&&byK(A,k),X:A&&A.u.find(x=>x.k==k)}};
-const head=(t,p,btn='')=>`<header class="${p?'sub':''}">${p?`<button class="ib" data-go="${p}" aria-label="Wstecz">${ic('back')}</button>`:''}${p?'':'<div class="hd"><p class="mk">Legiobuilder <i>beta</i></p>'}<h1 class="${t.length>17?'long':''}">${esc(t)}</h1>${p?'':'</div>'}${btn}</header>`;
+const head=(t,p,btn='')=>`<header class="${p?'sub':''}">${p?`<button class="ib" data-go="${p}" aria-label="Wstecz">${ic('back')}</button>`:''}${p?'':'<div class="hd"><p class="mk">Legiobuilder <i>beta</i> <i style="font-size:10px;color:#a3a7aa">0.6.0</i></p>'}<h1 class="${t.length>17?'long':''}">${esc(t)}</h1>${p?'':'</div>'}${btn}</header>`;
 const fnd=`<button class="ib" data-act="find" aria-label="Szukaj jednostki">${ic('find')}</button>`;
 // w legionach najpierw własne jednostki, potem wspólne
 const split=(f,l,fn)=>{const a=l.filter(u=>!u.cm),b=l.filter(u=>u.cm);return a.length&&b.length?`<h2>${F[f].n}</h2>${a.map(fn).join('')}<hr class="dash"><h2>Legiones Astartes</h2>${b.map(fn).join('')}`:l.map(fn).join('')};
