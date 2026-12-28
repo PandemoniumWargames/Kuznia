@@ -4,6 +4,10 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.9.0 (28 grudnia 2026)
+
+- Ściąga: nowa część o terenie, także w Zone Mortalis
+
 ## 0.8.0 (28 grudnia 2026)
 
 - Kuźnia: można tworzyć własne postacie Solar Auxilia

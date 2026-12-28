@@ -1045,6 +1045,350 @@
     ]
    ],
    "uwagi": []
+  },
+  "te-ogolne": {
+   "n": "Przed bitwą",
+   "str": 234,
+   "skrot": "Gracze ustalają, czym jest każdy element terenu.",
+   "pola": [
+    [
+     "Ustalenie",
+     "Rulebook nie mówi, czym jest konkretna makieta. Uzgodnijcie to przed wystawieniem modeli i objective markerów, chyba że określa to misja."
+    ],
+    [
+     "Łączenie",
+     "Jeden element może należeć do kilku rodzajów, na przykład Area Terrain, który jest też Dangerous."
+    ],
+    [
+     "Open Terrain",
+     "Pusty stół. Nic nie daje i niczego nie utrudnia."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "te-area": {
+   "n": "Area Terrain",
+   "str": 235,
+   "skrot": "Las albo ruiny z wyznaczoną granicą: daje Cover Save i zawsze jest Difficult.",
+   "pola": [
+    [
+     "Cover Save",
+     "Dla modeli wewnątrz granicy: Light 6+, Medium 5+, Heavy 4+. AP broni nie ma na niego wpływu. Nie działa w walce wręcz."
+    ],
+    [
+     "Light",
+     "Nie zasłania Line of Sight."
+    ],
+    [
+     "Medium",
+     "Zasłania Line of Sight, gdy linia przechodzi przez więcej niż 3\" takiego terenu."
+    ],
+    [
+     "Heavy",
+     "Zawsze zasłania Line of Sight: nie widać przez niego, do środka ani ze środka."
+    ],
+    [
+     "Ruch",
+     "Jak w Difficult Terrain."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": [
+    "Area Terrain liczy się jako nieskończenie wysoki, więc nie da się patrzeć nad Medium ani Heavy, nawet z góry (FAQ).",
+    "Modele stykające się podstawkami zawsze się widzą, bez względu na teren (str. 185)."
+   ]
+  },
+  "te-piece": {
+   "n": "Terrain Pieces",
+   "str": "235 i 245",
+   "skrot": "Pojedyncze przeszkody, takie jak skała: zasłaniają widok i trzeba je obejść.",
+   "pola": [
+    [
+     "Line of Sight",
+     "Zasłaniają. Linia musi ominąć przeszkodę."
+    ],
+    [
+     "Ruch",
+     "Droga modelu nie może przechodzić przez taką przeszkodę."
+    ],
+    [
+     "Podstawka",
+     "Podstawkę makiety pomija się przy mierzeniu i można na niej stawiać modele."
+    ],
+    [
+     "Atak",
+     "Nie można ich atakować, chyba że zasada specjalna mówi inaczej."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "te-difficult": {
+   "n": "Difficult Terrain",
+   "str": 236,
+   "skrot": "Spowalnia: -2 do M.",
+   "pola": [
+    [
+     "Wejście",
+     "Zanim ruszysz oddział, powiedz, czy wejdzie w taki teren. Modele, które mają wejść, dostają -2 do M na całą fazę Movement, nawet jeśli potem tam nie dojdą. Bez deklaracji nikt z oddziału nie może wejść."
+    ],
+    [
+     "Start w terenie",
+     "Modele zaczynające ruch w środku też mają -2 do M."
+    ],
+    [
+     "Szarża",
+     "Nie skraca Set-up Move ani Charge Move."
+    ],
+    [
+     "Cover Save",
+     "Tylko gdy to jednocześnie Area Terrain."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "te-dangerous": {
+   "n": "Dangerous Terrain",
+   "str": 236,
+   "skrot": "Spowalnia jak Difficult, a przy 1 na kości rani.",
+   "pola": [
+    [
+     "Ruch",
+     "Działają wszystkie zasady Difficult Terrain."
+    ],
+    [
+     "Test",
+     "Rzuć D6 za każdy model, który wchodzi, wychodzi albo przechodzi przez taki teren. Najwyżej raz w fazie na model. Szarża też wymaga testu."
+    ],
+    [
+     "Wynik 1",
+     "Model dostaje ranę z AP 2 i D 1. Chroni przed nią tylko Invulnerable Save."
+    ],
+    [
+     "Pojazdy",
+     "Przy 1 tracą 1 HP bez żadnych rzutów obronnych (str. 217)."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "te-impassable": {
+   "n": "Impassable Terrain",
+   "str": 236,
+   "skrot": "Nie można wejść ani przejść, trzeba obejść.",
+   "pola": [
+    [
+     "Ruch",
+     "Nie można na niego wejść, przejść przez niego ani skończyć na nim ruchu."
+    ],
+    [
+     "Wyjątek",
+     "Antigrav i Flyer mogą przelecieć nad nim, ale nie mogą tam skończyć ruchu."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "te-wyjatki": {
+   "n": "Kto ignoruje teren",
+   "str": "178, 223 i 333",
+   "skrot": "Antigrav, Super-heavy i Move Through Cover.",
+   "pola": [
+    [
+     "Antigrav",
+     "Oddział złożony tylko z takich modeli ignoruje teren, nad którym przelatuje. Nie może zacząć ani skończyć ruchu w Impassable Terrain. Gdy zaczyna albo kończy ruch w Dangerous Terrain, zdaje test."
+    ],
+    [
+     "Move Through Cover",
+     "Wystarczy jeden model z tą zasadą: cały oddział ignoruje Difficult i Dangerous Terrain, a testy zdaje automatycznie."
+    ],
+    [
+     "Super-heavy",
+     "Pojazd ignoruje Difficult i Dangerous Terrain, ale nie Impassable."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "te-poziomy": {
+   "n": "Piętra",
+   "str": 234,
+   "skrot": "Każde piętro to 3\" w pionie.",
+   "pola": [
+    [
+     "Ruch",
+     "Przejście na sąsiednie piętro liczy się zawsze jako 3\" w pionie."
+    ],
+    [
+     "Strzelanie",
+     "Zasięg i Line of Sight mierzysz normalnie."
+    ],
+    [
+     "Blast i Template",
+     "Trafiają modele tylko na jednym piętrze. Template działa na piętro, na którym stoi strzelec. Blast razem z Barrage trafia w najwyższe piętro pod środkiem znacznika."
+    ],
+    [
+     "Pojazdy",
+     "Nie wjeżdżają na piętra i nie można ich tam wystawić, także na dach budynku (errata)."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "te-budynki": {
+   "n": "Budynki",
+   "str": "237–238",
+   "skrot": "Działają jak nieruchomy transport, do którego może wejść każdy.",
+   "pola": [
+    [
+     "Wejście",
+     "Budynek nie należy do nikogo. W środku może być naraz jeden oddział."
+    ],
+    [
+     "Profil",
+     "Mały: pancerz 8, HP 8, 6 miejsc. Średni: 11, 10, 12 miejsc. Duży: 13, 12, 22 miejsca. Pancerz jest taki sam z każdej strony."
+    ],
+    [
+     "Atak",
+     "Można do niego strzelać i szarżować jak na pojazd. W walce wręcz trafiasz automatycznie. Glancing Hit zabiera 1 HP, bez rzutu na Vehicle Damage Table. Penetrating Hit zabiera tyle HP, ile wynosi D."
+    ],
+    [
+     "Zniszczenie",
+     "Oddział musi wysiąść i zdać Panic Check. W miejscu budynku zostaje Medium Area Terrain (Cover Save 5+)."
+    ],
+    [
+     "Dach",
+     "Battlements to Medium Area Terrain (Cover Save 5+) i jedno z wejść do budynku."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": [
+    "Za zniszczenie budynku nie ma VP, chyba że misja albo gracze ustalą inaczej."
+   ]
+  },
+  "tz-korytarze": {
+   "n": "Korytarze i komnaty",
+   "str": "",
+   "skrot": "Zwykła podłoga, ale szybki ruch grozi śmiercią modelu.",
+   "pola": [
+    [
+     "Teren",
+     "Liczą się jako Open Terrain i Confined Space (10), chyba że misja podaje inną wartość."
+    ],
+    [
+     "Hazard Test",
+     "Za każdy model, który w jednej fazie ruszył się o więcej niż 9\", rzuć D6. Przy 1 model od razu ginie. Nie dotyczy Set-up Move i Charge Move liczonych razem."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "tz-sciany": {
+   "n": "Ściany",
+   "str": "",
+   "skrot": "Zasłaniają widok i zatrzymują wszystkich, także Antigrav.",
+   "pola": [
+    [
+     "Ruch i widok",
+     "Impassable Terrain dla każdego modelu. Nie można przejść, przelecieć ani patrzeć przez nie lub nad nimi."
+    ],
+    [
+     "Zasięg",
+     "Mierz najkrótszą drogą dookoła ścian i zamkniętych drzwi, nie przez nie."
+    ],
+    [
+     "Blast",
+     "Znacznik zatrzymuje się na ścianie i zamkniętych drzwiach. Model, do którego nie da się poprowadzić od środka znacznika linii omijającej ściany, nie jest trafiony (str. 10)."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "tz-barykady": {
+   "n": "Barykady",
+   "str": "",
+   "skrot": "Cover Save 5+ przeciw ostrzałowi z drugiej strony.",
+   "pola": [
+    [
+     "Cover Save 5+",
+     "Gdy linie strzału wszystkich strzelających z danej Fire Group przechodzą przez barykadę, oddział będący celem stoi do niej bliżej niż strzelcy, a strzał nie jest z broni Barrage."
+    ],
+    [
+     "Ruch",
+     "Można przez nie przejść, ale maksymalny ruch jest o 2\" krótszy."
+    ],
+    [
+     "Line of Sight",
+     "Nie zasłaniają."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "tz-confined": {
+   "n": "Confined Space (X)",
+   "str": 11,
+   "skrot": "Za ciasno dla dużych modeli.",
+   "pola": [
+    [
+     "Kto nie wejdzie",
+     "Modele z Bulky równym X albo większym oraz pojazdy, które mają bazowo co najmniej 3 HP. Dla nich to Impassable Terrain, także gdy mają Antigrav."
+    ],
+    [
+     "Pozostali",
+     "Dla nich to Open Terrain, bez Cover Save."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "tz-drzwi": {
+   "n": "Drzwi: Doorway (X)",
+   "str": 12,
+   "skrot": "Zaczynają zamknięte. Można je otworzyć, zamknąć albo zniszczyć.",
+   "pola": [
+    [
+     "Zamknięte",
+     "Impassable Terrain, zasłaniają Line of Sight."
+    ],
+    [
+     "Otwarte",
+     "Można przez nie patrzeć i przechodzić. Pojazd nigdy nie przejedzie."
+    ],
+    [
+     "Duże modele",
+     "Bulky większe niż X: M spada o różnicę, a w szarży model nie przejdzie wcale. Bulky większe niż dwa razy X: nie przejdzie nigdy."
+    ],
+    [
+     "Obsługa",
+     "W fazie Movement oddział, który zaczął albo skończył ruch w kontakcie z drzwiami, może zdać Intelligence Check modelem w 2\" od nich. Zdany otwiera albo zamyka drzwi. Jeden test na oddział dla każdych drzwi w turze gracza."
+    ],
+    [
+     "Zmiażdżenie",
+     "Jeśli drzwi zamkną się na modelu albo rozerwą Unit Coherency, oddział dostaje trafienie z S 8, AP - i D 2, a drzwi znikają do końca bitwy."
+    ],
+    [
+     "Zniszczenie",
+     "Pancerz 12 z każdej strony i 3 HP. Glancing Hit zabiera 1 HP. Przy 0 HP drzwi zostają otwarte do końca bitwy."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "tz-drabiny": {
+   "n": "Drabiny, schody i włazy",
+   "str": "",
+   "skrot": "Jedyna droga między poziomami.",
+   "pola": [
+    [
+     "Ruch",
+     "W pionie rusza się tylko model w kontakcie z drabiną, schodami albo włazem. Jeden poziom to 3\"."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
   }
  },
  "reakcje": [
@@ -1070,5 +1414,24 @@
   "zm-masselevator",
   "zm-takecover",
   "zm-bypass"
+ ],
+ "teren": [
+  "te-ogolne",
+  "te-area",
+  "te-piece",
+  "te-difficult",
+  "te-dangerous",
+  "te-impassable",
+  "te-wyjatki",
+  "te-poziomy",
+  "te-budynki"
+ ],
+ "terenZm": [
+  "tz-korytarze",
+  "tz-sciany",
+  "tz-barykady",
+  "tz-confined",
+  "tz-drzwi",
+  "tz-drabiny"
  ]
 }
