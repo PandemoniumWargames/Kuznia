@@ -4,6 +4,11 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.11.0 (28 grudnia 2026)
+
+- Kuźnia: własny oficer Solar Auxilia może mieć do 9 przybocznych z własnym uzbrojeniem, za dodatkowe punkty
+- Kuźnia: ceny oficerów Solar Auxilia liczone dokładniej z cen w księdze
+
 ## 0.10.0 (28 grudnia 2026)
 
 - Opisy gambitów i reakcji Solar Auxilia, także kohort przypisanych do legionów
