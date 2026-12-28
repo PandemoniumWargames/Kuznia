@@ -1,0 +1,45 @@
+name: Zgłoś błąd
+description: Coś jest nie tak w aplikacji albo w danych jednostki
+title: "[Błąd] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dzięki za pomoc! Pola z gwiazdką są wymagane, resztę wypełnij, jeśli pasuje.
+        Zgłoszenie jest publiczne, więc nie podawaj prywatnych danych i nie wklejaj zdjęć ani skanów stron z książek. Wystarczy numer strony.
+  - type: input
+    id: wersja
+    attributes:
+      label: Numer wersji
+      description: Drobny numer obok nazwy Legiobuilder w aplikacji.
+      placeholder: np. 0.12.0
+    validations:
+      required: true
+  - type: input
+    id: telefon
+    attributes:
+      label: Telefon
+      description: Model telefonu i przeglądarka. Jeśli używasz komputera, też to napisz.
+      placeholder: np. Samsung Galaxy S23, Chrome
+    validations:
+      required: true
+  - type: input
+    id: jednostka
+    attributes:
+      label: Armia i jednostka
+      description: Jeśli błąd dotyczy konkretnej armii lub jednostki.
+      placeholder: np. Iron Hands, Tactical Squad
+  - type: textarea
+    id: opis
+    attributes:
+      label: Co jest źle?
+      description: Napisz, co widzisz i jak powinno być. Możesz dodać zrzut ekranu z aplikacji.
+    validations:
+      required: true
+  - type: input
+    id: strona
+    attributes:
+      label: Strona w księdze
+      description: Jeśli błąd dotyczy zasad, punktów lub statystyk.
+      placeholder: np. Liber Astartes, str. 50
