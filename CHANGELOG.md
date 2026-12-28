@@ -4,6 +4,11 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.8.0 (28 grudnia 2026)
+
+- Kuźnia: można tworzyć własne postacie Solar Auxilia
+- Kuźnia: nowe propozycje zasad i artefaktów dla Solar Auxilia
+
 ## 0.7.0 (28 grudnia 2026)
 
 - Drugie dotknięcie zaznaczonej opcji ją odznacza
