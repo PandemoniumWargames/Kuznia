@@ -1389,6 +1389,356 @@
    ],
    "kroki": [],
    "uwagi": []
+  },
+  "fo-zasady": {
+   "n": "Wybór i wystawienie",
+   "str": "191–192",
+   "skrot": "Każda armia może je wziąć. Stoją na stole od początku i się nie ruszają.",
+   "pola": [
+    [
+     "Wybór",
+     "Battlefield Fortifications Detachment, czyli Additional Detachment dostępny dla każdej frakcji i strony. Nie można ich dobrać przez Logistical Benefit."
+    ],
+    [
+     "Wystawienie",
+     "Po przydzieleniu stref wystawienia, a przed wszystkimi innymi modelami. Najpierw wszystkie swoje fortyfikacje stawia gracz, który miał wyższy rzut o strefy, potem przeciwnik. Każdy we własnej strefie."
+    ],
+    [
+     "Czego nie robią",
+     "Nie ruszają się, nie trafiają do Reserves i nie kontrolują ani nie blokują objective markerów. Nie dostają statusów, nikt nie może do nich dołączyć."
+    ],
+    [
+     "Reakcje",
+     "Żadnych, chyba że podtyp na to pozwala."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "fo-atak": {
+   "n": "Atakowanie fortyfikacji",
+   "str": 192,
+   "skrot": "Atakujesz ją jak nieruchomy pojazd.",
+   "pola": [
+    [
+     "Trafienia",
+     "Rzuty na trafienie i przebicie pancerza jak przeciw pojazdowi ze statusem Stationary. W walce wręcz trafiasz automatycznie. Działa broń z Detonation."
+    ],
+    [
+     "Obrażenia",
+     "Glancing Hit zabiera 1 HP, a Penetrating Hit tyle, ile wynosi D broni."
+    ],
+    [
+     "Walka wręcz",
+     "Można na nią szarżować, ale sama nie atakuje i nie wiąże oddziałów walką. Strona, która ma w walce same fortyfikacje, zawsze przegrywa. Fortyfikacja nie zdaje Panic Checks i nie wybiera Aftermath."
+    ],
+    [
+     "Oddział w środku",
+     "Gdy fortyfikacja straci HP w Fight Sub-Phase, po rozliczeniu Aftermath jej gracz rzuca kością. Przy wyniku 1 oddział musi wysiąść i zdać Panic Check. Jeśli wróg użył melta bombs albo breacher charges, rzut ma -1, więc dzieje się to przy 1 lub 2. Gdy nie ma którędy wysiąść, oddział może zostać."
+    ],
+    [
+     "0 HP",
+     "Oddział wysiada, fortyfikacja znika i zostawia Medium Area Terrain, który jest też Difficult. Potem oddział zdaje Panic Check."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "fo-typy": {
+   "n": "Emplacement, Bunker, Structure",
+   "str": 193,
+   "skrot": "Podtyp mówi, czy fortyfikacja strzela, mieści piechotę i czy można ją przejąć.",
+   "pola": [
+    [
+     "Emplacement",
+     "Ma BS i strzela. Może wykonać reakcje Return Fire i Interceptor."
+    ],
+    [
+     "Bunker",
+     "Ma Transport Capacity. Wchodzi do niego tylko Infantry bez zasady Bulky. Można go przejąć."
+    ],
+    [
+     "Structure",
+     "Nie ma broni ani miejsca dla oddziału. Można ją przejąć."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "fo-przejecie": {
+   "n": "Capturing",
+   "str": 194,
+   "skrot": "Bunker albo Structure wroga możesz przejąć na początku Effects Sub-Phase swojej End Phase.",
+   "pola": [
+    [
+     "Warunki",
+     "Styka się z nią co najmniej jeden twój model bez Routed, w 6\" od niej nie ma modeli gracza, który ją kontroluje, a w środku nikogo nie ma."
+    ],
+    [
+     "Efekt",
+     "Od tej chwili jest twoja, a dla przeciwnika staje się wrogim modelem. Przeciwnik może ją odbić na tych samych zasadach."
+    ],
+    [
+     "Punkty",
+     "Samo przejęcie nie daje Victory Points i nie liczy się jako zniszczenie."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "fo-ladunki": {
+   "n": "Breacher charges",
+   "str": 194,
+   "skrot": "Ładunki do burzenia fortyfikacji, +10 pkt za model.",
+   "pola": [
+    [
+     "Kto",
+     "Model Legiones Astartes z podtypem Command albo Sergeant, który ma boarding shield."
+    ],
+    [
+     "Kiedy",
+     "W Fight Sub-Phase, gdy po stronie wroga są same fortyfikacje lub budynki."
+    ],
+    [
+     "Profil",
+     "Combat Initiative 0, zawsze 1 atak, trafia automatycznie. S 10, AP -, D D6."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "fo-vengeance": {
+   "n": "Vengeance Weapon Battery",
+   "str": 195,
+   "skrot": "100 pkt. Pancerz 11, HP 6, BS 2. Emplacement.",
+   "pola": [
+    [
+     "Vengeance battlecannon",
+     "R 48, FP 1, S 8, AP 3, D 2. Blast (3\"), Pinning (1)."
+    ],
+    [
+     "Avenger bolt cannon",
+     "Zamiast działa za +15 pkt. R 36, FP 5, S 6, AP 3, D 1. Suppressive (1)."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "fo-hammerfall": {
+   "n": "Hammerfall Bunker",
+   "str": 196,
+   "skrot": "150 pkt. Pancerz 11, HP 6, BS 2. Emplacement.",
+   "pola": [
+    [
+     "Hyperios missile launcher",
+     "R 48, FP 3, S 7, AP 3, D 2. Skyfire, Rapid Tracking."
+    ],
+    [
+     "Heavy bolter array",
+     "R 36, FP 6, S 5, AP 3, D 1. Heavy (FP), Weapons Array."
+    ],
+    [
+     "Heavy flamer array",
+     "Zamiast bolterów za darmo. Template, FP 1, S 5, AP 4, D 1. Panic (2), Weapons Array."
+    ],
+    [
+     "Weapons Array",
+     "Broń strzela raz w każdą z czterech stron: przód, lewo, prawo i tył. Nie są to Snap Shots."
+    ],
+    [
+     "Forward Deployment",
+     "Możesz ją wystawić wszędzie, byle co najmniej 12\" od strefy wystawienia wroga."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": [
+    "Mimo nazwy nie ma podtypu Bunker, więc nikt do niego nie wejdzie i nie można go przejąć."
+   ]
+  },
+  "fo-void": {
+   "n": "Void Shield Generator",
+   "str": 197,
+   "skrot": "120 pkt. Pancerz 11, HP 8. Structure.",
+   "pola": [
+    [
+     "Włączenie",
+     "W Effects Sub-Phase swojej Start Phase możesz go włączyć. Rzuć kością i dodaj liczbę wcześniejszych włączeń w tej bitwie."
+    ],
+    [
+     "1–3",
+     "Generator oraz modele Infantry, Automata, Walker i Paragon w 6\" od niego mają Invulnerable Save 6+ przeciw strzelaniu do początku twojej następnej tury."
+    ],
+    [
+     "4–6",
+     "To samo, ale tylko w 3\"."
+    ],
+    [
+     "7",
+     "Wypalony: do końca bitwy nie można go włączyć."
+    ],
+    [
+     "8 lub więcej",
+     "Wybucha: Blast 10\" nad generatorem, każdy model pod znacznikiem dostaje trafienie S 6, AP -, D 1. Potem zdejmij generator ze stołu."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": [
+    "Tarcza działa też na modele wroga, które stoją w zasięgu."
+   ]
+  },
+  "fo-skyshield": {
+   "n": "Skyshield Landing Pad",
+   "str": 198,
+   "skrot": "100 pkt. Pancerz 11, HP 6. Structure.",
+   "pola": [
+    [
+     "Platform",
+     "Modele mogą na niej stać i kończyć ruch, jak na Light Area Terrain. Wystające części zasłaniają jednak Line of Sight."
+    ],
+    [
+     "Drop Mission",
+     "Flyer, który kończy ruch tej misji w 3\" od lądowiska, może wysadzić oddział w dowolnym miejscu na nim."
+    ],
+    [
+     "Extraction Mission",
+     "Flyer, który kończy ruch tej misji w 3\" od lądowiska, może od razu zabrać własny oddział, jeśli wszystkie modele oddziału stykają się z lądowiskiem."
+    ],
+    [
+     "Forward Deployment",
+     "Możesz ją wystawić wszędzie, byle co najmniej 12\" od strefy wystawienia wroga."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "fo-aegis": {
+   "n": "Aegis Defence Line",
+   "str": 199,
+   "skrot": "70 pkt. Core Platform (pancerz 11, HP 3) i 6 Barricades. Structure.",
+   "pola": [
+    [
+     "Większa linia",
+     "Za +50 pkt druga Core Platform i 6 Barricades. Druga platforma musi być w Unit Coherency z pierwszą."
+    ],
+    [
+     "Core Platform",
+     "Modele na platformie mają Cover Save 5+. Widać na nią i z niej, ale nie widać przez nią na drugą stronę."
+    ],
+    [
+     "Barricades",
+     "Infantry i Paragon w kontakcie z barykadą mają Cover Save 5+. Przejście przez nią skraca ruch o 2\". Nie zasłania Line of Sight."
+    ],
+    [
+     "Ustawienie",
+     "Każda barykada styka się z platformą albo z inną barykadą, tak by cały łańcuch dochodził do platformy."
+    ],
+    [
+     "Zniszczenie",
+     "Barykad nie można atakować. Zostają na stole także po zniszczeniu platformy."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "fo-firestorm": {
+   "n": "Firestorm Redoubt",
+   "str": 200,
+   "skrot": "200 pkt. Pancerz 12, HP 8, BS 2, miejsce dla 10. Emplacement, Bunker.",
+   "pola": [
+    [
+     "Dwa Icarus lascannon arrays",
+     "Każdy: R 48, FP 2, S 9, AP 2, D 2. Skyfire, Armourbane."
+    ],
+    [
+     "Firing Point (3)",
+     "Gdy w środku jest oddział, w Shooting Phase masz dodatkowy atak z broni najwyżej 3 modeli w środku, jako Snap Shots z ich BS. Może mieć inny cel. Bez broni z Overload i innej, która może zranić strzelców lub nałożyć na nich status."
+    ],
+    [
+     "Battlements",
+     "Na dach wchodzi się tylko przez Disembark z tej fortyfikacji, a schodzi przez Embark. Antigrav może po prostu zejść. Zasady Battlements: Rulebook str. 238."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
+  },
+  "fo-redemption": {
+   "n": "Fortress of Redemption",
+   "str": 201,
+   "skrot": "300 pkt. Pancerz 12, HP 10, BS 2, miejsce dla 22. Emplacement, Bunker.",
+   "pola": [
+    [
+     "Twin Icarus lascannon",
+     "R 48, FP 2, S 9, AP 2, D 1. Skyfire, Armourbane."
+    ],
+    [
+     "Orbital Defence",
+     "Wrogi model z Orbital Assault Vehicle, który wchodzi przez Deep Strike i stanie w 12\" od fortyfikacji, dostaje 1 trafienie S 8, AP -, D 4. Rozlicz je, zanim ktokolwiek wysiądzie."
+    ],
+    [
+     "Battlements",
+     "Na dach wchodzi się tylko przez Disembark z tej fortyfikacji, a schodzi przez Embark. Antigrav może po prostu zejść. Zasady Battlements: Rulebook str. 238."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": [
+    "Skrót zasady Orbital Defence w PDF-ie mówi o 18\", a jej pełny tekst o 12\". Podajemy pełny tekst."
+   ]
+  },
+  "fo-aquila": {
+   "n": "Aquila Strongpoint",
+   "str": "202–203",
+   "skrot": "100 pkt i obowiązkowa opcja. Pancerz 12, HP 8, BS 2, miejsce dla 17. Emplacement, Bunker.",
+   "pola": [
+    [
+     "Void Missile Silo",
+     "+100 pkt. Daje Orbital Defence: wrogi model z Orbital Assault Vehicle, który wchodzi przez Deep Strike i stanie w 12\" od fortyfikacji, dostaje 1 trafienie S 8, AP -, D 4. Rozlicz je, zanim ktokolwiek wysiądzie."
+    ],
+    [
+     "Macro Cannon",
+     "+200 pkt. Aquila macro-cannon: R 216, FP 1, S 12, AP 4, D 3. Blast (7\"), Barrage (3), Stun (3), Minimum Range (24), Macro."
+    ],
+    [
+     "Minimum Range (24)",
+     "Cel musi być co najmniej 24\" od działa."
+    ],
+    [
+     "Macro",
+     "Strzela tylko do oddziału z modelem Vehicle, Paragon albo z bazowym W 10 lub więcej. Nie można jej użyć w reakcji."
+    ],
+    [
+     "Firing Point (3)",
+     "Gdy w środku jest oddział, w Shooting Phase masz dodatkowy atak z broni najwyżej 3 modeli w środku, jako Snap Shots z ich BS. Może mieć inny cel. Bez broni z Overload i innej, która może zranić strzelców lub nałożyć na nich status."
+    ],
+    [
+     "Battlements",
+     "Na dach wchodzi się tylko przez Disembark z tej fortyfikacji, a schodzi przez Embark. Antigrav może po prostu zejść. Zasady Battlements: Rulebook str. 238."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": [
+    "Skrót zasady Orbital Defence w PDF-ie mówi o 18\", a jej pełny tekst o 12\". Podajemy pełny tekst."
+   ]
+  },
+  "fo-primus": {
+   "n": "Primus Redoubt",
+   "str": 204,
+   "skrot": "400 pkt, najwyżej jeden. Pancerz 14, HP 8, BS 3, miejsce dla 12. Emplacement, Bunker.",
+   "pola": [
+    [
+     "Primus turbo laser",
+     "R 96, FP 1, S 12, AP 2, D 4. Blast (3\"), Armourbane, Macro."
+    ],
+    [
+     "Macro",
+     "Strzela tylko do oddziału z modelem Vehicle, Paragon albo z bazowym W 10 lub więcej. Nie można jej użyć w reakcji."
+    ],
+    [
+     "Battlements",
+     "Na dach wchodzi się tylko przez Disembark z tej fortyfikacji, a schodzi przez Embark. Antigrav może po prostu zejść. Zasady Battlements: Rulebook str. 238."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": []
   }
  },
  "reakcje": [
@@ -1433,5 +1783,21 @@
   "tz-confined",
   "tz-drzwi",
   "tz-drabiny"
+ ],
+ "fort": [
+  "fo-zasady",
+  "fo-atak",
+  "fo-typy",
+  "fo-przejecie",
+  "fo-ladunki",
+  "fo-vengeance",
+  "fo-hammerfall",
+  "fo-void",
+  "fo-skyshield",
+  "fo-aegis",
+  "fo-firestorm",
+  "fo-redemption",
+  "fo-aquila",
+  "fo-primus"
  ]
 }

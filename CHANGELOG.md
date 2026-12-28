@@ -4,6 +4,11 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.13.0 (28 grudnia 2026)
+
+- Ściąga, część „Teren”: fortyfikacje z dodatku Legacies, z etykietą LEGACY
+- Opisane jest wystawianie, atakowanie i przejmowanie fortyfikacji oraz wszystkie dziewięć umocnień z punktami i profilami
+
 ## 0.12.0 (28 grudnia 2026)
 
 - Karty jednostek: każdą etykietę w sekcji Keywords można kliknąć i przeczytać krótki opis
