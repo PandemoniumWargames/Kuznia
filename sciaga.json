@@ -115,7 +115,8 @@
       ]
      ],
      "uwagi": [
-      "Ruch zmniejsza teren, a modele zatrzymują się 1\" od wroga."
+      "Difficult i Dangerous Terrain skracają ucieczkę o 2\", tak jak zwykły ruch.",
+      "Żaden model nie może zakończyć ucieczki bliżej niż 1\" od wroga. Omija go, a jeśli się nie da, staje wcześniej, w najdalszym dozwolonym miejscu."
      ]
     }
    ]
