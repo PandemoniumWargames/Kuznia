@@ -340,11 +340,11 @@ const fromReal=(u,_,__,f=CODE[u.frakcja],trait)=>{const base=u.sklad.reduce((s,c
 /* ---------- GRAFIKI ----------
    art/: własne ilustracje (źródła w zrodla-grafik/). photos/: tymczasowe zdjęcia jednostek; photos/index.json to lista id.
    Usunięcie id z listy przywraca ilustrację. */
-// ilustracje: art-pack/<armia>.json i t.json (kafelki) z obrazami; źródła w art/, pakuje je zrodla-grafik/pakuj.py
-const ART={},art=k=>ART[k]??=fetch(`art-pack/${k}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>ART[k]=j).catch(()=>{delete ART[k];return{}});
+// ilustracje: art-pack/<armia>.bin i t.bin (kafelki) z obrazami, budowa pliku w zrodla-grafik/pakuj.py; źródła w art/
+const ART={},art=k=>ART[k]??=fetch(`art-pack/${k}.bin`).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>{const n=4+new DataView(b).getUint32(0,1),s=JSON.parse(new TextDecoder().decode(new Uint8Array(b,4,n-4)));for(const i in s)s[i]=URL.createObjectURL(new Blob([new Uint8Array(b,n+s[i][0],s[i][1])],{type:'image/webp'}));return ART[k]=s}).catch(()=>{delete ART[k];return{}});
 const paint=()=>document.querySelectorAll('img[data-art]:not([src])').forEach(i=>{const n=i.dataset.art,p=art(n.endsWith('-t')?'t':n.split('-')[0]);if(typeof p.then=="function")p.then(j=>paint1(i,n,j));else paint1(i,n,p)}),paint1=(i,n,j)=>{if(j[n])i.src=j[n]};
 new MutationObserver(paint).observe(document,{childList:true,subtree:true});
-// ukryte: 5 szybkich dotknięć obrazka Daemons of Slaanesh włącza i wyłącza zabawne ilustracje (S.zab, art-pack/sne.json, źródło zrodla-grafik/zabawne-sn.js)
+// ukryte: 5 szybkich dotknięć obrazka Daemons of Slaanesh włącza i wyłącza zabawne ilustracje (S.zab, art-pack/sne.bin, źródło zrodla-grafik/zabawne-sn.js)
 const zab=f=>f=='sn'&&S.zab;let zt=[];
 document.addEventListener('click',e=>{if(!e.target.matches?.('img.ban[data-art^="sn-"],img.ban[data-art="sn"],img.ban[data-art^="sne"]'))return;const t=Date.now();zt=[...zt.filter(x=>t-x<2500),t];if(zt.length<5)return;zt=[];S.zab=S.zab?0:1;save();render()});
 let PHOTO=new Set();
