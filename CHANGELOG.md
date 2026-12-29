@@ -4,6 +4,9 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.20.0 (29 grudnia 2026)
+- Interfejs aplikacji po angielsku: menu, przyciski, komunikaty, karty jednostek i strony frakcji. Ściąga i misje na razie zostają po polsku
+
 ## 0.19.0 (29 grudnia 2026)
 
 - Przełącznik PL/EN obok numeru wersji: krótkie opisy zasad, mocy i wyposażenia także po angielsku. Reszta aplikacji na razie zostaje po polsku
