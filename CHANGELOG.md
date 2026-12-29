@@ -4,6 +4,11 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.15.0 (29 grudnia 2026)
+
+- Iron Hands: oddział War-engine ze slotu The Iron-clad pokazuje podtyp Champion przy wyborze, na karcie, na liście armii i w widoku bitewnym
+- Gdy w detachmencie jest kilka oddziałów War-engine, możesz wskazać, który zajmuje ten slot
+
 ## 0.14.0 (29 grudnia 2026)
 
 - Nowy układ na tablecie i komputerze: aplikacja wypełnia ekran, a listy są w kilku kolumnach
