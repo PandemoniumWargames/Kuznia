@@ -4,6 +4,10 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.21.1 (29 grudnia 2026)
+- Opisy porównane z księgami i journalami
+- Dokładniejsze opisy zasad Primarchów, asasynów, Custodes i vox
+
 ## 0.21.0 (29 grudnia 2026)
 - Ściąga i misje także po angielsku
 
