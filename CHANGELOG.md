@@ -4,6 +4,13 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.14.0 (29 grudnia 2026)
+
+- Nowy układ na tablecie i komputerze: aplikacja wypełnia ekran, a listy są w kilku kolumnach
+- Na szerokim ekranie menu jest z boku, a karta jednostki pokazuje statystyki obok uzbrojenia
+- Na dużych monitorach wszystko jest odpowiednio większe
+- Zainstalowana na tablecie aplikacja może się obracać. Na telefonie nic się nie zmienia
+
 ## 0.13.1 (29 grudnia 2026)
 
 - Pełne opisy ulepszeń Decurion przy czołgach
