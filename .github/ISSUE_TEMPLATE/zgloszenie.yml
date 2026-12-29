@@ -12,7 +12,7 @@ body:
     id: wersja
     attributes:
       label: Numer wersji
-      description: Drobny numer obok nazwy Legiobuilder w aplikacji.
+      description: Drobny numer obok nazwy Pandemonium Builder w aplikacji.
       placeholder: np. 0.12.0
     validations:
       required: true

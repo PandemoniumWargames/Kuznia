@@ -1,13 +1,17 @@
 # Lista zmian
 
-Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym drukiem obok nazwy Legiobuilder. Dotknij go, a zobaczysz tę listę. Podaj go, gdy zgłaszasz błąd.
+Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym drukiem obok nazwy Pandemonium Builder. Dotknij go, a zobaczysz tę listę. Podaj go, gdy zgłaszasz błąd.
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
+
+## 0.18.1 (29 grudnia 2026)
+
+- Nowa nazwa: Pandemonium Builder (dawniej Legiobuilder). Adres strony i zapisane listy zostają bez zmian
 
 ## 0.18.0 (29 grudnia 2026)
 
 - Dotknięcie numeru wersji na górze ekranu pokazuje listę zmian
-- Dotknięcie nazwy Legiobuilder otwiera stronę „O aplikacji” z informacjami prawnymi, opisem, jak powstała, kontaktem do autora i linkami do projektu
+- Dotknięcie nazwy aplikacji otwiera stronę „O aplikacji” z informacjami prawnymi, opisem, jak powstała, kontaktem do autora i linkami do projektu
 
 ## 0.17.0 (29 grudnia 2026)
 
