@@ -4,6 +4,12 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.23.0 (29 grudnia 2026)
+- Na próbę: punktacja bitwy. Przy armii jest przycisk „Rozpocznij bitwę”, a aplikacja sumuje punkty obu graczy tura po turze
+- Podpowiedzi imion przeciwników z wcześniejszych bitew
+- Odhaczanie celów drugorzędnych i zniszczonych oddziałów
+- Podsumowanie po bitwie i historia bitew, zapisane tylko na Twoim urządzeniu
+
 ## 0.22.0 (29 grudnia 2026)
 - Czytelniejsza karta jednostki: opcje pogrupowane według modelu, krótsze statystyki i profile broni w jednym wierszu
 - Pojedyncze ulepszenia zaznaczasz od razu, bez rozwijania sekcji
