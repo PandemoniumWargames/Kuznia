@@ -4,6 +4,10 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.16.3 (29 grudnia 2026)
+
+- Blackshields z Panoply of Old nie mogą już wziąć Prosperine Arcana
+
 ## 0.16.2 (29 grudnia 2026)
 
 - Oddziały Shattered Legions nie mogą już wziąć Prosperine Arcana

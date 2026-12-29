@@ -265,7 +265,7 @@ const lots=(...n)=>l=>l.filter(x=>n.includes(unit(x.id).n)).length>3,num=(l,n)=>
 const T_='Tactical Squad',A_='Assault Squad',B_='Breacher Squad',D_='Despoiler Squad';
 const SIRE={ih:lots(T_,B_),da:l=>l.length>3&&num(l,T_)&&num(l,A_)&&num(l,B_),ec:lots(T_,A_),iw:lots(T_,B_),sw:lots('Grey Slayer Pack'),im:lots(T_,B_),nl:lots('Terror Squad',A_),ba:lots(A_),we:lots(A_,D_),um:l=>num(l,A_)>1&&num(l,T_)>1,dg:lots(T_),ts:l=>l.filter(x=>picks(x).some(n=>ARCANA.includes(n))).length>3,sh:lots(T_,D_),wb:lots(D_,T_),sl:l=>l.length>3&&l.every(x=>gear(unit(x.id),x).some(n=>/Forge-crafted/i.test(n))),rg:lots(T_,A_),al:lots(T_,A_)};
 const ARCANA=['Raptora','Pyrae','Pavoni','Corvidae','Athanaean','Osiraean'];
-// Prosperine Arcana (LH 220) to nie zbrojownia, więc wymaga cechy Thousand Sons: Shattered Legions jej nie mają (decyzja Maćka, 2026-12-29). nie = opcja niedostępna, zostaje w danych, bo zapisane listy trzymają numery opcji
+// Prosperine Arcana (LH 220) to nie zbrojownia, więc wymaga cechy Thousand Sons: Shattered Legions jej nie mają (decyzja Maćka, 2026-12-29), a Panoply of Old u Blackshields daje tylko opcje zastępujące Wargear. nie = opcja niedostępna, zostaje w danych, bo zapisane listy trzymają numery opcji
 const arcO=o=>o.wybor.some(w=>ARCANA.includes(w.n))&&{nie:1};
 const L=['M','WS','BS','S','T','W','I','A','LD','CL','WP','IN'],V=['M','WS','BS','S','ARMOUR','FRONT','SIDE','REAR','PRIMARY','EXPOSED','I','A','HP'];
 let U=[],Z={},UI=new Map();const unit=id=>UI.get(id);
@@ -350,7 +350,7 @@ const fromReal=(u,_,__,f=CODE[u.frakcja],trait)=>{const base=u.sklad.reduce((s,c
  op.push(...(TR[f]?.o?.(u)||[]));
  if(g||u.id=='iron-father')op.push({...ih,kto:g?{max:1,model:g.na}:{max:1},wybor:[{n:'Gorgon Terminator Armour',pkt:30}],uwaga:'Tylko Iron Hands. Daje Heavy i Feel No Pain (5+).'});
  const own=op.slice();op.push(...armoury(u,f,op,vars,base,ex).map(o=>/^Order of/.test(o.t)?o:{...o,zb:f}));
- if(XL.includes(f))Object.keys(LG).filter(k=>!XL.includes(k)).forEach(k=>op.push(...armoury(u,k,own,vars,base,ex,0).map(o=>({...o,tr:{f,lg:k,...(f=='sx'&&arcO(o))},t:`${title(o)} (${F[k].n})`}))));
+ if(XL.includes(f))Object.keys(LG).filter(k=>!XL.includes(k)).forEach(k=>op.push(...armoury(u,k,own,vars,base,ex,0).map(o=>({...o,tr:{f,lg:k,...arcO(o)},t:`${title(o)} (${F[k].n})`}))));
  const D2=DEC[u.nazwa]?(XL.includes(f)?Object.keys(LG):[f]).flatMap(k=>(LG[k]?.ulepszenia||[]).filter(e=>/^Decurion/.test(e.nazwa)&&e.dla.startsWith(u.nazwa)).map(e=>({n:e.nazwa,pkt:e.pkt,d:`Daje ${e.daje.join(' i ')}. Tylko bez innej broni Pintle. ${src(k,e)}.`,...(k!=f&&{tr:{f,lg:k}})}))):[];
  if(DEC[u.nazwa]&&LEG(f)&&!uq(u))op.push({t:'Legiones Decurion',dec:1,kto:{max:1},wybor:[{n:'Decurion Defensor',pkt:DEC[u.nazwa][0],d:'Daje Point Defence. Wymaga broni Pintle innej niż havoc launcher.'},{n:'Decurion Locus',pkt:DEC[u.nazwa][1],d:'Daje augury scanner i Locus Strike.'},...D2],uwaga:(u.nazwa=='Sicaran'?'Tylko z twin accelerator autocannon albo punisher rotary cannon. ':'')+'Liber Astartes, str. 20.'});
  if(IH&&/Vehicle/.test(ty)&&!uq(u))op.push({...ih,kto:{},wybor:[{n:'Armatus Necrotechnika',pkt:10,za_model:true}],uwaga:'Tylko Iron Hands. Daje Auto-repair (5+). Liber Astartes, str. 229.'});
@@ -1099,7 +1099,7 @@ const route=()=>location.hash.slice(1)||'baza';
 let cur='',prev='',parent='';
 const go=h=>{if(route()==h)render();else location.hash=h};
 const ctx=()=>{const [,a,k]=route().split('-');const A=S.r.find(x=>x.id==a);return{A,D:A&&byK(A,k),X:A&&A.u.find(x=>x.k==k)}};
-const head=(t,p,btn='')=>`<header class="${p?'sub':''}">${p?`<button class="ib" data-go="${p}" aria-label="Wstecz">${ic('back')}</button>`:''}${p?'':'<div class="hd"><p class="mk">Legiobuilder <i>beta</i> <i style="font-size:10px;color:#a3a7aa">0.16.2</i></p>'}<h1 class="${t.length>17?'long':''}">${esc(t)}</h1>${p?'':'</div>'}${btn}</header>`;
+const head=(t,p,btn='')=>`<header class="${p?'sub':''}">${p?`<button class="ib" data-go="${p}" aria-label="Wstecz">${ic('back')}</button>`:''}${p?'':'<div class="hd"><p class="mk">Legiobuilder <i>beta</i> <i style="font-size:10px;color:#a3a7aa">0.16.3</i></p>'}<h1 class="${t.length>17?'long':''}">${esc(t)}</h1>${p?'':'</div>'}${btn}</header>`;
 const fnd=`<button class="ib" data-act="find" aria-label="Szukaj jednostki">${ic('find')}</button>`;
 // w legionach najpierw własne jednostki, potem wspólne
 const split=(f,l,fn)=>{const a=l.filter(u=>!u.cm),b=l.filter(u=>u.cm);return a.length&&b.length?`<h2>${F[f].n}</h2>${a.map(fn).join('')}<hr class="dash"><h2>Legiones Astartes</h2>${b.map(fn).join('')}`:l.map(fn).join('')};
