@@ -44,8 +44,8 @@
  "flesh-knit protocols": "Rytuał, 12\": oddział Lacrymaerta dostaje Quicken (M i I +1) albo Fortify (+1 S i T). Na koniec każdy model dostaje ranę (AP -, D 1), przed którą chroni tylko pancerz.",
  "frenzon": "Hatred na piechotę, kawalerię i Automata oraz Heedless.",
  "fury of ages": "Rytuał, 6\": oddział Myrmidax, także w walce, dostaje Fortify (+1 S i T) albo Guide (+1 WS i BS). Na koniec każdy model dostaje ranę (AP -, D 1), przed którą chroni tylko pancerz.",
- "gorgon terminator armour": "Feel No Pain (5+) i podtyp Heavy. Kto strzela do tego oddziału, ryzykuje Suppressed, gdy pancerz wybroni choć jeden strzał.",
- "gorgon pattern terminator armour": "Gdy pancerz wybroni choć jeden strzał, strzelający oddział zdaje test Cool albo dostaje Suppressed.",
+ "gorgon terminator armour": "Feel No Pain (5+) i podtyp Heavy. Gdy wrogi oddział strzela do oddziału z tym pancerzem w Assault Phase (zwykle Volley Attacks) i pancerz albo INV wybroni choć jedną ranę, ten wróg po Volley Attacks zdaje test Cool: 2D6, najwyżej tyle co jego CL. Gdy nie zda, dostaje Suppressed. Zwykły ostrzał w Shooting Phase tego nie wywołuje.",
+ "gorgon pattern terminator armour": "Gdy wrogi oddział strzela do oddziału z tym pancerzem w Assault Phase (zwykle Volley Attacks) i pancerz albo INV wybroni choć jedną ranę, ten wróg po Volley Attacks zdaje test Cool: 2D6, najwyżej tyle co jego CL. Gdy nie zda, dostaje Suppressed. Zwykły ostrzał w Shooting Phase tego nie wywołuje.",
  "gravis praesidium shield": "Inv 4+ i cecha Shield.",
  "hunters of beasts": "W walce z oddziałem, w którym ktoś ma T 6 lub więcej, rany mają D wyższe o 1.",
  "icon of allegiance": "Model dostaje 1 Honour Point za każdy wygrany Challenge i 1 za każdą wygraną walkę, w której był wrogi model inny niż pojazd. Traci wszystkie, gdy zginie albo gdy ktokolwiek w jego oddziale dostanie Disgraced. Na koniec bitwy wybierasz jeden taki model i dostajesz tyle Victory Points, ile ma Honour Points.",
@@ -119,5 +119,10 @@
  "void missile silo": "Daje Orbital Defence: wrogie Drop Pody lądujące w 12\" dostają trafienie S 8, AP -, D 4.",
  "saturnine teleport synchroniser": "Model w Reserves ma Deep Strike, jeśli do jego oddziału dołączył model z Saturnine teleportation transponder.",
  "warpfire mantle": "Gdy oddział obroni ranę od strzałów, oddziały w 8\" bez tego płaszcza zdają test T. Nieudany to D3 rany z AP 2 i D 1, bez rzutów obronnych.",
- "osiraean": "Tylko Saturnine i oddziały Walker. W strzelaniu Psychometry obniża Overload oddziału o 1, a Machine Empathy w Start Phase przywraca modelowi 1 W."
+ "osiraean": "Tylko Saturnine i oddziały Walker. W strzelaniu Psychometry obniża Overload oddziału o 1, a Machine Empathy w Start Phase przywraca modelowi 1 W.",
+ "decurion defensor": "Point Defence: gdy wróg szarżuje na ten czołg, po zwykłym Volley Attack robi on drugi, z jednej broni Pintle. Jeśli zginie od niego choć jeden model, wszystkie Charge Rolls tego oddziału w tej fazie mają -1. Wymaga broni Pintle innej niż havoc launcher.",
+ "decurion locus": "Augury scanner: po trafieniach z jego ostrzału cel nie może korzystać z Shrouded, poza Snap Shots. Locus Strike: w reakcji Return Fire cała broń Turret liczy się jako Defensive, więc można z niej strzelać. Broń Turret, która już jest Defensive, może mieć wtedy +1 do trafienia.",
+ "decurion sagittar": "Pintle Mounted Iliastus assault cannon z zasadami Skyfire i Precision (6+). Augury scanner: po trafieniach z jego ostrzału cel nie może korzystać z Shrouded, poza Snap Shots. Tylko bez innej broni Pintle. Liber Astartes, str. 188.",
+ "decurion lanius": "Pintle Mounted banestrike bolt cannon i Brutal Enforcement: na początku Move Sub-Phase możesz strzelić z niego do swojego oddziału z Routed w 12\". Ten ostrzał nie wymaga testów Leadership, a oddział traci potem Routed. Tylko bez innej broni Pintle. Liber Hereticus, str. 246.",
+ "decurion magna": "Incursor pattern command array: czołg może robić reakcje Overwatch i Return Fire przeciw każdemu oddziałowi, nie tylko przeciw Paragon, Super-heavy, Knight i Titan. Z Suppressed albo Stunned ma Auto-repair (4+)."
 }

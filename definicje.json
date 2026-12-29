@@ -356,7 +356,7 @@
  "Augmetic Transport Bay": "Transport zabiera tylko Automata z cechą Blackshields, a jego CAP rośnie o 3.",
  "Impact Reactive Doors": "Po lądowaniu drzwi muszą być otwarte. Oddział ze środka musi wysiąść w najbliższej Move Sub-Phase, a modele, które nie zdołają wysiąść, giną.",
  "Inductii": "Gdy ten oddział zajmuje slot Prime, nie daje żadnej Prime Advantage.",
- "Malefic": "Oddział złożony z samych modeli Malefic nie dostaje Tactical Statuses. Zamiast każdego statusu dostaje D3 rany z AP 2 i D 1, bez żadnych Saving Throws. Zasady obniżające LD, CL, WP i IN na te modele nie działają. Do oddziału z modelem Malefic mogą dołączyć tylko modele Malefic i odwrotnie.",
+ "Malefic": "Oddział złożony z samych modeli Malefic zdaje testy przeciw statusom normalnie. Gdy nie zda i miałby dostać Tactical Status, nie dostaje go, tylko D3 ran z AP 2 i D 1, bez żadnych Saving Throws. Tak samo jest ze statusem, który wchodzi bez testu. Zasady obniżające LD, CL, WP i IN na te modele nie działają. Do oddziału z modelem Malefic mogą dołączyć tylko modele Malefic i odwrotnie.",
  "Smokescreen": "Reakcja za 1 punkt, gdy wróg ostrzeliwuje oddział, w którym większość modeli ma tę cechę (Step 3 ostrzału, przed trafieniami). Do końca tej Shooting Phase cały oddział ma Shrouded (5+): na 5+ odrzuca ranę, Glancing albo Penetrating Hit z każdego ostrzału.",
  "Concealed Positions": "Oddział w Reserves, w którym wszyscy mają tę zasadę, może użyć reakcji Concealed Ambush.",
  "Wraiths": "Po ruchu Rush możesz zrobić test Willpower oddziału. Udany: w następnej turze wroga wszystkie szarże na ten oddział są Disordered. Nieudany: oddział dostaje Stunned.",

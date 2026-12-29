@@ -4,6 +4,11 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.13.1 (29 grudnia 2026)
+
+- Pełne opisy ulepszeń Decurion przy czołgach
+- Dokładniejsze opisy Gorgon Terminator Armour i podtypu Malefic
+
 ## 0.13.0 (28 grudnia 2026)
 
 - Ściąga, część „Teren”: fortyfikacje z dodatku Legacies, z etykietą LEGACY
