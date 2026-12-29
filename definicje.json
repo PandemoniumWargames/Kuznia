@@ -531,7 +531,7 @@
  "#Legio Titanicus": "Cecha frakcji tytanów. Decyduje, w jakich detachmentach można je wystawić. Sama nie daje premii.",
  "#Imperialis Militia": "Cecha frakcji wojsk planetarnych. Taka armia wybiera Provenances, które dają oddziałom premie.",
  "#Blackshields": "Cecha frakcji marines bez legionu. Zastępuje cechę legionu, więc taki detachment nie może mieć modeli innego legionu. Armia dostaje własne zasady zamiast Legion Tactica.",
- "#Shattered Legions": "Cecha armii złożonej z ocalałych kilku legionów. Oddziały zachowują cechę swojego legionu.",
+ "#Shattered Legions": "Cecha armii złożonej z ocalałych kilku legionów. Zastępuje cechę legionu: zamiast swojej Legion Tactica oddział ma Mutable Tactics legionów wybranych dla armii.",
  "#Knights-Errant": "Cecha frakcji wybrańców Malcadora. Taki oddział może być tylko w detachmencie z innymi Knights-Errant.",
  "#Anathema Psykana": "Cecha frakcji Sióstr Ciszy. Decyduje, w jakich detachmentach można je wystawić. Sama nie daje premii.",
  "#Cults Abominatio": "Tylko Traitor. Nie zajmuje zwykłych slotów. Do armii wchodzi przez Prime Advantage Cult Operative w Primary Detachment.",
