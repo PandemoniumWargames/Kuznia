@@ -265,6 +265,8 @@ const lots=(...n)=>l=>l.filter(x=>n.includes(unit(x.id).n)).length>3,num=(l,n)=>
 const T_='Tactical Squad',A_='Assault Squad',B_='Breacher Squad',D_='Despoiler Squad';
 const SIRE={ih:lots(T_,B_),da:l=>l.length>3&&num(l,T_)&&num(l,A_)&&num(l,B_),ec:lots(T_,A_),iw:lots(T_,B_),sw:lots('Grey Slayer Pack'),im:lots(T_,B_),nl:lots('Terror Squad',A_),ba:lots(A_),we:lots(A_,D_),um:l=>num(l,A_)>1&&num(l,T_)>1,dg:lots(T_),ts:l=>l.filter(x=>picks(x).some(n=>ARCANA.includes(n))).length>3,sh:lots(T_,D_),wb:lots(D_,T_),sl:l=>l.length>3&&l.every(x=>gear(unit(x.id),x).some(n=>/Forge-crafted/i.test(n))),rg:lots(T_,A_),al:lots(T_,A_)};
 const ARCANA=['Raptora','Pyrae','Pavoni','Corvidae','Athanaean','Osiraean'];
+// Prosperine Arcana (LH 220) to nie zbrojownia, więc wymaga cechy Thousand Sons: Shattered Legions jej nie mają (decyzja Maćka, 2026-12-29). nie = opcja niedostępna, zostaje w danych, bo zapisane listy trzymają numery opcji
+const arcO=o=>o.wybor.some(w=>ARCANA.includes(w.n))&&{nie:1};
 const L=['M','WS','BS','S','T','W','I','A','LD','CL','WP','IN'],V=['M','WS','BS','S','ARMOUR','FRONT','SIDE','REAR','PRIMARY','EXPOSED','I','A','HP'];
 let U=[],Z={},UI=new Map();const unit=id=>UI.get(id);
 // osobne rysunki pojazdów i artylerii: [rodzaj, wzór nazwy], pierwszy pasujący; reszta czołgów dostaje „tank”
@@ -348,7 +350,7 @@ const fromReal=(u,_,__,f=CODE[u.frakcja],trait)=>{const base=u.sklad.reduce((s,c
  op.push(...(TR[f]?.o?.(u)||[]));
  if(g||u.id=='iron-father')op.push({...ih,kto:g?{max:1,model:g.na}:{max:1},wybor:[{n:'Gorgon Terminator Armour',pkt:30}],uwaga:'Tylko Iron Hands. Daje Heavy i Feel No Pain (5+).'});
  const own=op.slice();op.push(...armoury(u,f,op,vars,base,ex).map(o=>/^Order of/.test(o.t)?o:{...o,zb:f}));
- if(XL.includes(f))Object.keys(LG).filter(k=>!XL.includes(k)).forEach(k=>op.push(...armoury(u,k,own,vars,base,ex,0).map(o=>({...o,tr:{f,lg:k},t:`${title(o)} (${F[k].n})`}))));
+ if(XL.includes(f))Object.keys(LG).filter(k=>!XL.includes(k)).forEach(k=>op.push(...armoury(u,k,own,vars,base,ex,0).map(o=>({...o,tr:{f,lg:k,...(f=='sx'&&arcO(o))},t:`${title(o)} (${F[k].n})`}))));
  const D2=DEC[u.nazwa]?(XL.includes(f)?Object.keys(LG):[f]).flatMap(k=>(LG[k]?.ulepszenia||[]).filter(e=>/^Decurion/.test(e.nazwa)&&e.dla.startsWith(u.nazwa)).map(e=>({n:e.nazwa,pkt:e.pkt,d:`Daje ${e.daje.join(' i ')}. Tylko bez innej broni Pintle. ${src(k,e)}.`,...(k!=f&&{tr:{f,lg:k}})}))):[];
  if(DEC[u.nazwa]&&LEG(f)&&!uq(u))op.push({t:'Legiones Decurion',dec:1,kto:{max:1},wybor:[{n:'Decurion Defensor',pkt:DEC[u.nazwa][0],d:'Daje Point Defence. Wymaga broni Pintle innej niż havoc launcher.'},{n:'Decurion Locus',pkt:DEC[u.nazwa][1],d:'Daje augury scanner i Locus Strike.'},...D2],uwaga:(u.nazwa=='Sicaran'?'Tylko z twin accelerator autocannon albo punisher rotary cannon. ':'')+'Liber Astartes, str. 20.'});
  if(IH&&/Vehicle/.test(ty)&&!uq(u))op.push({...ih,kto:{},wybor:[{n:'Armatus Necrotechnika',pkt:10,za_model:true}],uwaga:'Tylko Iron Hands. Daje Auto-repair (5+). Liber Astartes, str. 229.'});
@@ -360,7 +362,7 @@ const fromReal=(u,_,__,f=CODE[u.frakcja],trait)=>{const base=u.sklad.reduce((s,c
  if(LEG(f)&&!XL.includes(f)&&!cm&&!uq(u)&&!/Command|Warlord|Lord of War/.test(u.rola)){const raw=u.opcje.filter(o=>!o.zastapione_przez_legacy);Object.keys(F).filter(k=>LEG(k)&&k!=f&&(LG[k]||k=='ih')&&!XL.includes(k)&&k!='ke').forEach(k=>{const tr={f,lg:k,ob:1};
   raw.forEach((o,i)=>{const W=op[i].wybor;if(k=='ih'&&bossM(o))W.filter(w=>w.n=='Plasma pistol').forEach(w=>W.push({...w,n:'Graviton pistol',pkt:w.pkt+5,zb:undefined,tr}));
    o.wybor.filter(q=>q.lista).forEach(q=>W.push(...(k=='ih'?Z.listy[q.lista].filter(e=>e.tylko):LG[k].dopisz_do_list?.[q.lista]||[]).map(e=>({n:e.n,pkt:o.lista_za_darmo?0:e.pkt,za_model:true,z:q.lista,war:e.warunek,tr}))))});
-  op.push(...armoury(u,k,own,vars,base,ex,0).map(o=>({...o,tr,t:`${title(o)} (${F[k].n})`})));
+  op.push(...armoury(u,k,own,vars,base,ex,0).map(o=>({...o,tr:{...tr,...arcO(o)},t:`${title(o)} (${F[k].n})`})));
   if(k=='ih'&&/Vehicle/.test(ty))op.push({tr,kto:{},wybor:[{n:'Armatus Necrotechnika',pkt:10,za_model:true}],uwaga:'Iron Hands. Daje Auto-repair (5+). Liber Astartes, str. 229.'})})}
  if(base==1&&!ex)op.forEach(o=>o.solo=1);
  op.forEach(o=>{if(o.wybor[0].n=='Minoris'){o.t='Załoga';o.uwaga='Zastępuje cechę [Crew].'}if(/ta sama broń/.test(o.uwaga||'')){o.para=1;o.t='Ramiona';o.uwaga='Zakładamy, że ta sama broń może być na obu ramionach.'}});return op};
@@ -480,7 +482,7 @@ const whyR=(u,x,w)=>{const c=w.war.match(/^cecha (\S+)/)?.[1];return c?`Wymaga c
 const why=(u,x,i)=>{const o=u.o[i],t=taker(u,x,i),z=o.zamien;if(u.max==1&&z&&here(u,x,o)&&z.every(w=>left(u,x,w)>0))return'Wraca: '+z.join(', ')+'.';return t?`Już wymienione: ${t}.`:o.kto.warunek?`Warunek: ${o.kto.warunek}.`:''};
 // zapis wyboru oddawanej broni; gdy wybrana już poszła na co innego, zostaje druga
 const fixZ=x=>{const u=unit(x.id),n={};u.o.forEach((o,i)=>{const j=oddaje(u,x,i);if(j<0)return;n[i]=j;const s=x.zd?.[i];if(AU&&s!==undefined&&s!=j&&o.zamien_dowolne[s])AU.push({x,z:`${pick(u,x,i)[0]} jest teraz zamiast: ${o.zamien_dowolne[j]}`,p:`Już wymienione: ${taker(u,x,i)}.`})});if(Object.keys(n).length)x.zd=n;else delete x.zd};
-const fix=x=>{const p=AU&&x.o.map(v=>[...v]);fix0(x);fixZ(x);fixW(x);if(p){const u=unit(x.id);u.o.forEach((o,i)=>o.wybor.forEach((w,j)=>{const n=(p[i]?.[j]||0)-x.o[i][j];if(n>0)AU.push({x,t:(n>1||u.max>1&&!o.kto.caly_oddzial?n+'× ':'')+w.n,p:!zbM(x,o)||!zbM(x,w)||[o,w].some(z=>z.tr?.ob&&!on(x,z.tr))?'Zmieniła się cecha legionu oddziału.':w.war&&!allow(u,x,w)?whyR(u,x,w):why(u,x,i)})}))}};
+const fix=x=>{const p=AU&&x.o.map(v=>[...v]);fix0(x);fixZ(x);fixW(x);if(p){const u=unit(x.id);u.o.forEach((o,i)=>o.wybor.forEach((w,j)=>{const n=(p[i]?.[j]||0)-x.o[i][j];if(n>0)AU.push({x,t:(n>1||u.max>1&&!o.kto.caly_oddzial?n+'× ':'')+w.n,p:o.tr?.nie?'Prosperine Arcana tylko dla oddziałów z cechą Thousand Sons.':!zbM(x,o)||!zbM(x,w)||[o,w].some(z=>z.tr?.ob&&!on(x,z.tr))?'Zmieniła się cecha legionu oddziału.':w.war&&!allow(u,x,w)?whyR(u,x,w):why(u,x,i)})}))}};
 const fix0=x=>{const u=unit(x.id);u.o.forEach((o,i)=>{if(!here(u,x,o))x.o[i]=o.wybor.map(()=>0)});for(let r=0;r<2;r++)u.o.forEach((o,i)=>{const{T,P}=cap(u,x,i);x.o[i]=o.wybor.map((_,j)=>allow(u,x,o.wybor[j])?Math.min(x.o[i]?.[j]||0,P,most(x,o.wybor[j])):0);for(let j=x.o[i].length-1;j>=0;j--)while(x.o[i][j]&&seats(u,x,i)>T)x.o[i][j]--})};
 const cost=x=>{const u=unit(x.id);return u.p+(x.sz-u.min)/u.grp*u.ep+(u.vars[x.v]?.pkt||0)*(u.vars[x.v]?.all?x.sz:1)+sum(u.o.map((o,i)=>sum(o.wybor.map((w,j)=>{const c=x.o[i][j];return !c?0:w.pkt*(w.za_model&&o.kto.caly_oddzial?amt(u,x,i):c)}))))};
 const total=a=>sum(a.u.map(cost));
@@ -533,7 +535,7 @@ const icR=(y,r)=>y.pr=='The Iron-clad'?r=='War-engine':y.pr=='Logisticae'&&y.lb=
 // oddział innego legionu ze slotu Rewards of Treachery albo Exemplars of the Legion: zmienia cechę legionu na n
 const obcy=x=>{const a=x&&inA(x),d=a&&byK(a,x.d),u=d&&unit(x.id);if(!d||!LEG(u.f)||!inD(a,d).some(y=>XTRA[y.pr])||okF(a,d,u))return null;const g=xtra(a,d,x.r).find(y=>/^(Rew|Exe)/.test(y.pr)&&xok(a,d,y,u));return g?{g,n:g.pr=='Rewards of Treachery'?'Alpha Legion':'Shattered Legions'}:null};
 // zbrojownie, z których korzysta taki oddział; null = bez zmian. Każda jest „tylko dla modeli z cechą legionu”, a modele Shattered Legions biorą ze zbrojowni legionów wybranych dla armii
-const zbL=x=>{const q=obcy(x);return q?q.n=='Alpha Legion'?['al']:inA(x).tr?.sx||[]:null},zbM=(x,o)=>!o.zb||(zbL(x)?.includes(o.zb)??true);
+const zbL=x=>{const q=obcy(x);return q?q.n=='Alpha Legion'?['al']:inA(x).tr?.sx||[]:null},zbM=(x,o)=>{const l=o.zb&&zbL(x);return !l||l.includes(o.zb)&&!(o.wybor&&arcO(o))};
 // krótka notka o tej premii na liście armii i w tekście listy
 const icN=x=>{const q=icS(x),o=obcy(x);return q?.ma?`${q.g.pr}: ${ICT[q.g.pr]}`:o?`${o.g.pr}: cecha ${o.n}`:''};
 // jednostki spoza armii detachmentu: demony w Primary i jego detachmentach, asasyni dzięki Clade Operative
@@ -635,7 +637,7 @@ const PZ={Revenants:[['Fear (1)']],'Unnatural Resilience':[['Eternal Warrior (2)
 /* ---------- CECHY ARMII ----------
    a.tr[f]: wybrane Provenances (mi), Ætheric Dominion (de), Oaths of Moment (bs) albo legiony (sx). a.po: legion z Panoply of Old, a.bh: wybór z The Broken Helix.
    l(): lista {n, k (zapisywana nazwa), str, d (opis), al, lista (dopiski do list)}, o(u): dodatkowe opcje jednostki */
-const onA=(a,t)=>{if(t.zm)return !!a?.zm;const l=a?.tr?.[t.f]||[];return t.lg?t.f=='bs'?l.includes('Panoply of Old')&&a.po==t.lg:l.includes(t.lg):l.includes(t.n)},on=(x,t)=>t.ob?!!zbL(x)?.includes(t.lg):onA(inA(x),t);
+const onA=(a,t)=>{if(t.nie)return false;if(t.zm)return !!a?.zm;const l=a?.tr?.[t.f]||[];return t.lg?t.f=='bs'?l.includes('Panoply of Old')&&a.po==t.lg:l.includes(t.lg):l.includes(t.n)},on=(x,t)=>t.ob?!t.nie&&!!zbL(x)?.includes(t.lg):onA(inA(x),t);
 const oathD=(a,d,n)=>d.f=='bs'&&(d.by||d==prim(a)||d.n=='Allied Detachment')&&!!a.tr?.bs?.includes(n),oath=(x,n)=>{const a=inA(x),d=a?.d&&byK(a,x.d);return !!d&&oathD(a,d,n)};
 const zz=z=>[...Object.entries(z).filter(([k])=>/^[A-Z]+$/.test(k)).map(([k,v])=>k+' '+(typeof v=='number'&&v>0?'+':'')+v),...(z.daje||[]),z.podtyp&&'podtyp '+z.podtyp].filter(Boolean).join(', ');
 const memo=f=>{let v;return()=>v??=f()};
@@ -1097,7 +1099,7 @@ const route=()=>location.hash.slice(1)||'baza';
 let cur='',prev='',parent='';
 const go=h=>{if(route()==h)render();else location.hash=h};
 const ctx=()=>{const [,a,k]=route().split('-');const A=S.r.find(x=>x.id==a);return{A,D:A&&byK(A,k),X:A&&A.u.find(x=>x.k==k)}};
-const head=(t,p,btn='')=>`<header class="${p?'sub':''}">${p?`<button class="ib" data-go="${p}" aria-label="Wstecz">${ic('back')}</button>`:''}${p?'':'<div class="hd"><p class="mk">Legiobuilder <i>beta</i> <i style="font-size:10px;color:#a3a7aa">0.16.1</i></p>'}<h1 class="${t.length>17?'long':''}">${esc(t)}</h1>${p?'':'</div>'}${btn}</header>`;
+const head=(t,p,btn='')=>`<header class="${p?'sub':''}">${p?`<button class="ib" data-go="${p}" aria-label="Wstecz">${ic('back')}</button>`:''}${p?'':'<div class="hd"><p class="mk">Legiobuilder <i>beta</i> <i style="font-size:10px;color:#a3a7aa">0.16.2</i></p>'}<h1 class="${t.length>17?'long':''}">${esc(t)}</h1>${p?'':'</div>'}${btn}</header>`;
 const fnd=`<button class="ib" data-act="find" aria-label="Szukaj jednostki">${ic('find')}</button>`;
 // w legionach najpierw własne jednostki, potem wspólne
 const split=(f,l,fn)=>{const a=l.filter(u=>!u.cm),b=l.filter(u=>u.cm);return a.length&&b.length?`<h2>${F[f].n}</h2>${a.map(fn).join('')}<hr class="dash"><h2>Legiones Astartes</h2>${b.map(fn).join('')}`:l.map(fn).join('')};
@@ -1430,7 +1432,7 @@ document.addEventListener('change',e=>{const wb=e.target.id.match(/^kwb(\d)$/);i
 dlg.addEventListener('keydown',e=>{if(e.key=='Enter'&&/^a[nl]$/.test(e.target.id)){e.preventDefault();act.ok()}});
 cur=route();$('#app').innerHTML='<p class="empty">Wczytuję jednostki…</p>';
 const start=()=>fetch('photos/index.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(l=>{PHOTO=new Set(l);return Promise.all(['units.json','zasady.json','definicje.json','wyposazenie.json','sciaga.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()})))}).then(([d,z,df,wy,sc])=>{SC=sc;otwF(cur);MI=z.misje;Z=z;DEF=df;Object.entries(CECHY).forEach(([n,[,t]])=>DEF[n]=t);Object.entries(CECHY).filter(([,[s]])=>/^L[AH] /.test(s)).forEach(([n,[s,t]])=>takt(n).split(' i ').forEach(z=>{DEF[dn(z)]??=t;(Z.strony[s.slice(0,2)]??={})[z]??=s.slice(3)}));Object.entries(ARCB).forEach(([c,n])=>{DEF[dn(n)]??=CECHY[c][1];(Z.strony.LM??={})[n]??=CECHY[c][0].slice(3)});WYP=wy;MK=Object.keys(DEF).filter(k=>k[0]=='§'&&k[1]).map(k=>k.slice(1));Object.entries(WYP).forEach(([k,t])=>{if(mocL(t).length)DEF[up1(k)]??=t});Z.mapa['Graviton pistol']=['graviton-pistol'];/* pięść i broń przy niej osobno: po wymianie combi-boltera na karcie nie zostaje jego profil */Object.keys(Z.mapa).filter(n=>/^(Paired )?(Gravis|Leviathan) .* and /.test(n)).forEach(n=>{const ps=parts(n),l=Z.mapa[n];if(ps.length==l.length)ps.forEach((t,i)=>Z.mapa[t]??=[l[i]])});Z.low=Object.fromEntries(Object.entries(Z.mapa).map(([n,l])=>[nw(n),l]));legions();U=d.map(fromReal);const cm=d.filter(u=>u.frakcja=='legiones-astartes'),by=n=>d.find(u=>u.nazwa==n);
- U.push(...LG.sx.dowodcy.lista.map(q=>fromReal(d.find(u=>u.id==q.id||u.id.endsWith(q.id)),0,0,'sx',{f:'sx',lg:CODE[q.frakcja]})),...TR.mi.l().flatMap(p=>(p.j||[]).map(j=>{const u=by(j.jednostka);return fromReal({...u,statystyki:u.statystyki.map(s=>typeof s.BS=='number'?{...s,BS:s.BS-1,b0:s}:s),zasady:[...u.zasady,'Third-Line'],cechy:[...u.cechy.filter(c=>!/^\[(Mech|Leg)|Macrotek/.test(c)),'Imperialis Militia']},0,0,'mi',{f:'mi',n:p.n})})));Object.keys(F).filter(f=>LEG(f)&&f!='ih').forEach(f=>U.push(...cm.map(u=>fromReal(u,0,0,f))));KSAU=kSaBuduj(d);UI=new Map([...U,...KSAU].map(u=>[u.id,u]));boot();AU=[];save();const zd=AU;AU=null;render(1);auto(zd);if(upd)toast('Mamy już wszystkie jednostki. Sprawdź uzbrojenie w swoich listach.');self.ready=1}).catch(e=>{console.error(e);$('#app').innerHTML='<div class="empty"><p>Nie udało się wczytać jednostek.</p><button class="go" id="again">Spróbuj ponownie</button></div>';$('#again').onclick=start});
+ U.push(...LG.sx.dowodcy.lista.map(q=>fromReal(d.find(u=>u.id==q.id||u.id.endsWith(q.id)),0,0,'sx',{f:'sx',lg:CODE[q.frakcja]})),...TR.mi.l().flatMap(p=>(p.j||[]).map(j=>{const u=by(j.jednostka);return fromReal({...u,statystyki:u.statystyki.map(s=>typeof s.BS=='number'?{...s,BS:s.BS-1,b0:s}:s),zasady:[...u.zasady,'Third-Line'],cechy:[...u.cechy.filter(c=>!/^\[(Mech|Leg)|Macrotek/.test(c)),'Imperialis Militia']},0,0,'mi',{f:'mi',n:p.n})})));Object.keys(F).filter(f=>LEG(f)&&f!='ih').forEach(f=>U.push(...cm.map(u=>fromReal(u,0,0,f))));KSAU=kSaBuduj(d);UI=new Map([...U,...KSAU].map(u=>[u.id,u]));AU=[];boot();save();const zd=AU;AU=null;render(1);auto(zd);if(upd)toast('Mamy już wszystkie jednostki. Sprawdź uzbrojenie w swoich listach.');self.ready=1}).catch(e=>{console.error(e);$('#app').innerHTML='<div class="empty"><p>Nie udało się wczytać jednostek.</p><button class="go" id="again">Spróbuj ponownie</button></div>';$('#again').onclick=start});
 start();
 }
 </script><div id="pwa" role="status" hidden></div>
