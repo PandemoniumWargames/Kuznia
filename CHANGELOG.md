@@ -4,6 +4,17 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.22.0 (29 grudnia 2026)
+- Czytelniejsza karta jednostki: opcje pogrupowane według modelu, krótsze statystyki i profile broni w jednym wierszu
+- Pojedyncze ulepszenia zaznaczasz od razu, bez rozwijania sekcji
+- Krótsze listy jednostek i filtr ról na stronie Datasheets
+- Dotknij błędu armii, a aplikacja pokaże oddział do poprawy. Oddziały z błędem mają żółty znak
+- Przy dodawaniu jednostki widać pozostałe punkty i wyszukiwarkę, a za drogie jednostki są wyszarzone
+- Pasek punktów robi się czerwony po przekroczeniu limitu
+- Na próbę: Ściąga z tabelami trafień i zranień w widoku bitewnym
+- Te same angielskie nagłówki na karcie i w widoku bitewnym
+- Większe drobne napisy
+
 ## 0.21.1 (29 grudnia 2026)
 - Opisy porównane z księgami i journalami
 - Dokładniejsze opisy zasad Primarchów, asasynów, Custodes i vox
