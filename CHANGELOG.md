@@ -4,6 +4,12 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.19.0 (29 grudnia 2026)
+
+- Przełącznik PL/EN obok numeru wersji: krótkie opisy zasad, mocy i wyposażenia także po angielsku. Reszta aplikacji na razie zostaje po polsku
+- Aplikacja pamięta wybrany język. Domyślny jest polski
+- Dokładniejsze opisy Phalanx Formation i Stormbird Transport Bay
+
 ## 0.18.1 (29 grudnia 2026)
 
 - Nowa nazwa: Pandemonium Builder (dawniej Legiobuilder). Adres strony i zapisane listy zostają bez zmian
