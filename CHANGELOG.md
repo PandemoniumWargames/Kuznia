@@ -4,6 +4,10 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.24.0 (29 grudnia 2026)
+- Przycisk „Cofnij” w punktacji bitwy, także po zakończeniu bitwy przez pomyłkę
+- Dodaną turę i trwającą bitwę można usunąć
+
 ## 0.23.0 (29 grudnia 2026)
 - Na próbę: punktacja bitwy. Przy armii jest przycisk „Rozpocznij bitwę”, a aplikacja sumuje punkty obu graczy tura po turze
 - Podpowiedzi imion przeciwników z wcześniejszych bitew
