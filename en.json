@@ -2931,7 +2931,11 @@
 "+200 pkt. Aquila macro-cannon: R 216, FP 1, S 12, AP 4, D 3. Blast (7\"), Barrage (3), Stun (3), Minimum Range (24), Macro.": "+200 pts. Aquila macro-cannon: R 216, FP 1, S 12, AP 4, D 3. Blast (7\"), Barrage (3), Stun (3), Minimum Range (24), Macro.",
 "Cel musi być co najmniej 24\" od działa.": "The target must be at least 24\" from the cannon.",
 "Strzela tylko do oddziału z modelem Vehicle, Paragon albo z bazowym W 10 lub więcej. Nie można jej użyć w reakcji.": "It can only target a Unit that includes a Vehicle, a Paragon or a Model with base W 10 or more. It cannot be used in a Reaction.",
-"400 pkt, najwyżej jeden. Pancerz 14, HP 8, BS 3, miejsce dla 12. Emplacement, Bunker.": "400 pts, at most one. Armour 14, HP 8, BS 3, capacity 12. Emplacement, Bunker."
+"400 pkt, najwyżej jeden. Pancerz 14, HP 8, BS 3, miejsce dla 12. Emplacement, Bunker.": "400 pts, at most one. Armour 14, HP 8, BS 3, capacity 12. Emplacement, Bunker.",
+"Punktuje teraz:": "Scoring now:",
+"za sektor": "per Sector",
+"reszta stołu": "rest of the table",
+"Za każdy sektor, w którym ten gracz ma więcej oddziałów bez statusów. Oddział z Line (X) liczy się jako X oddziałów więcej.": "For each Sector where this player has more Units without Statuses. A Unit with Line (X) counts as X additional Units."
 },
 "nazwy": {
 "da": [

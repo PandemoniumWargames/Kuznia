@@ -4,6 +4,11 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.24.1 (29 grudnia 2026)
+- Punktacja Zone Mortalis: Sector Domination wpisujesz w turze przeciwnika, dla gracza, który ma punkty, i nie da się wpisać więcej, niż jest sektorów
+- Total Domination: Sector Domination punktuje tylko w ostatniej turze, a misja nie ma celu głównego
+- Szybkie przyciski za sektory w Nexus of Ruin i za model Paragon w Slayer of Champions
+
 ## 0.24.0 (29 grudnia 2026)
 - Przycisk „Cofnij” w punktacji bitwy, także po zakończeniu bitwy przez pomyłkę
 - Dodaną turę i trwającą bitwę można usunąć
