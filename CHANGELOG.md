@@ -4,6 +4,11 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.16.1 (29 grudnia 2026)
+
+- Oddział z Rewards of Treachery wybiera ulepszenia Alpha Legion, a oddział z Exemplars of the Legion ulepszenia legionów wybranych dla armii
+- Gdy oddział traci przez to ulepszenie dawnego legionu, aplikacja zdejmuje je i mówi dlaczego
+
 ## 0.16.0 (29 grudnia 2026)
 
 - Oddział ze slotu z Logisticae, Rewards of Treachery albo Exemplars of the Legion pokazuje swoją premię przy wyborze, na karcie, na liście armii i w widoku bitewnym
