@@ -4,6 +4,15 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.17.0 (29 grudnia 2026)
+
+- Zasady z The Battle of Tallarn, Part Two
+- Nowa armia Rogue Traders: Primus, Scion i Entourage, z Warrantami, które wpuszczają do niej dowódców innych armii. Można ją też dodać jako dodatkowy detachment
+- Legiony: Mortis Seeker, detachment Seeker Hunt i Seeker Elite, który zastępuje Seeker Squad. Zapisane listy zmienią się same
+- Solar Auxilia: doktryna Subterranea Pattern Cohort do Zone Mortalis
+- Trzy misje Unknown Territory, legendarna misja Kill Raid on Vault 16-12 i limit 2000 pkt w Zone Mortalis
+- Dwa nowe Reserves Stratagems w Ściądze
+
 ## 0.16.3 (29 grudnia 2026)
 
 - Blackshields z Panoply of Old nie mogą już wziąć Prosperine Arcana

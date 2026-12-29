@@ -990,6 +990,60 @@
    "kroki": [],
    "uwagi": []
   },
+  "zm-interdiction": {
+   "n": "Subterranean Interdiction",
+   "str": "34, Tallarn Part Two",
+   "skrot": "2+. Termite wychodzi spod ziemi w dowolnej pustej sekcji, ale 1 na kości go niszczy.",
+   "pola": [
+    [
+     "Kto",
+     "Oddział Termite w Reserves. Może wybrać tylko ten Stratagem."
+    ],
+    [
+     "Test",
+     "2+. Bez modyfikatorów. Niezdany test niszczy oddział razem z pasażerami."
+    ],
+    [
+     "Wejście",
+     "Dowolna sekcja, w której nie ma innych modeli. Gdy takiej nie ma, oddział wraca do Reserves."
+    ],
+    [
+     "Szarża w tej turze",
+     "Zasada tego nie zabrania."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": [
+    "Confined Space (X) go nie dotyczy. W sekcji z Confined Space (5) lub niższym ma do końca bitwy M 0 i nie może się ruszać ani obracać."
+   ]
+  },
+  "zm-sentries": {
+   "n": "Concealed Sentries",
+   "str": "34, Tallarn Part Two",
+   "skrot": "3+. Tarantula Battery w dowolnej pustej sekcji.",
+   "pola": [
+    [
+     "Kto",
+     "Oddział Tarantula Battery w Reserves."
+    ],
+    [
+     "Test",
+     "3+. Bez modyfikatorów. Po niezdanym teście oddział zostaje w Reserves."
+    ],
+    [
+     "Wejście",
+     "Dowolna sekcja, w której nie ma innych modeli. Gdy takiej nie ma, oddział wraca do Reserves."
+    ],
+    [
+     "Szarża w tej turze",
+     "Nie dotyczy, Tarantula się nie rusza."
+    ]
+   ],
+   "kroki": [],
+   "uwagi": [
+    "Można go wybrać w Reserves Sub-Phase tury dowolnego gracza."
+   ]
+  },
   "zm-takecover": {
    "n": "Reakcja: Take Cover",
    "str": "",
@@ -1762,6 +1816,8 @@
   "zm-flankingforce",
   "zm-teleportstrike",
   "zm-masselevator",
+  "zm-interdiction",
+  "zm-sentries",
   "zm-takecover",
   "zm-bypass"
  ],

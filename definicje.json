@@ -579,5 +579,11 @@
  "#Crew": "Doświadczenie załogi tytana, do wyboru w opcjach: Minoris (BS 3), Senioris (BS 4) albo Majoris (BS 5). Lepsza załoga łatwiej odnawia też void shields: na 6, 5+ albo 4+.",
  "#Minoris": "Początkująca załoga tytana: BS 3, a zbite void shields wracają na 6.",
  "#Senioris": "Doświadczona załoga tytana: BS 4, a zbite void shields wracają na 5+.",
- "#Majoris": "Elitarna załoga tytana: BS 5, a zbite void shields wracają na 4+."
+ "#Majoris": "Elitarna załoga tytana: BS 5, a zbite void shields wracają na 4+.",
+ "Ambush Killers": "W turze, w której model z tą zasadą wszedł w kontakt z wrogiem ruchem Set-up Move, jego broń do walki wręcz ma Impact (A) i Precision (5+).",
+ "Imperial Warrant": "Oddziały innych frakcji mogą wejść do Rogue Trader Detachment. Każdy Scion daje armii 1 Warrant i jeden Auxiliary Detachment. Primus daje 2 Warranty i jeden Auxiliary albo Apex. Te detachmenty wypełniasz oddziałami z cechą Rogue Trader albo z armii, którą daje Warrant.",
+ "Clearance Tactics": "Gdy oddział szarżuje na wroga, który w tej samej Player Turn zdawał test Leadership albo Cool (albo zdał go automatycznie), modele z tą zasadą mają Impact (I, A).",
+ "Welcome in every Court": "Modele z cechą Rogue Trader dołączają do oddziałów innych frakcji bez kar i wsiadają do każdego własnego transportu.",
+ "#Rogue Trader": "Model z listy Rogue Trader Lineage. Dołącza do oddziałów innych frakcji bez kar i wsiada do każdego własnego transportu, bez względu na jego frakcję (Welcome in every Court).",
+ "#Subterranea Tercio": "Modele z detachmentu Coordinated Assault, dostępnego dla kohort z doktryną Subterranea Pattern Cohort w Zone Mortalis."
 }
