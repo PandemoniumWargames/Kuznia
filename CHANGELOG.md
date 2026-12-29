@@ -4,6 +4,12 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.25.0 (29 grudnia 2026)
+- Nowa armia: Skitarii Conclaves z Journal Tactica „The Steel Hand of Mars”, z czterema cechami i własnymi ilustracjami
+- Skitarii jako sojusznicy, a u Rogue Traders także przez Warrant of the Mechanicum
+- Pakiet misji Relic Hunt i misja legendarna The Vaults of Tharsis
+- Nowszy profil Myrmidon Destructor Host u Mechanicum
+
 ## 0.24.1 (29 grudnia 2026)
 - Punktacja Zone Mortalis: Sector Domination wpisujesz w turze przeciwnika, dla gracza, który ma punkty, i nie da się wpisać więcej, niż jest sektorów
 - Total Domination: Sector Domination punktuje tylko w ostatniej turze, a misja nie ma celu głównego

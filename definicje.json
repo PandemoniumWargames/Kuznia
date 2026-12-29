@@ -585,5 +585,9 @@
  "Clearance Tactics": "Gdy oddział szarżuje na wroga, który w tej samej Player Turn zdawał test Leadership albo Cool (albo zdał go automatycznie), modele z tą zasadą mają Impact (I, A).",
  "Welcome in every Court": "Modele z cechą Rogue Trader dołączają do oddziałów innych frakcji bez kar i wsiadają do każdego własnego transportu.",
  "#Rogue Trader": "Model z listy Rogue Trader Lineage. Dołącza do oddziałów innych frakcji bez kar i wsiada do każdego własnego transportu, bez względu na jego frakcję (Welcome in every Court).",
- "#Subterranea Tercio": "Modele z detachmentu Coordinated Assault, dostępnego dla kohort z doktryną Subterranea Pattern Cohort w Zone Mortalis."
+ "#Subterranea Tercio": "Modele z detachmentu Coordinated Assault, dostępnego dla kohort z doktryną Subterranea Pattern Cohort w Zone Mortalis.",
+ "Zealous Followers": "Do testów cech oddział może użyć bazowej wartości z modelu Skitarii, który jest z własnego oddziału bez statusu Routed, w 6\" i w Line of Sight. Modyfikatory testującego oddziału działają normalnie.",
+ "Icon of Authority": "Gdy model wybierze tę broń do ataków w walce, wszystkie modele Skitarii w jego oddziale od razu tracą statusy Pinned, Suppressed i Stunned.",
+ "§Marshal Elect": "Reakcja, 1 punkt, raz na bitwę. Gdy własny Skitarii Battle-Pilgrym Marshal spadnie do 0 W, wybierasz własny oddział Skitarii z modelem Ordinator. W End Phase tej tury jeden Ordinator z tego oddziału dostaje podtyp Command oraz bazowe WS, A i LD większe o 1. Jedna jego broń do walki wręcz może też dostać Icon of Authority.",
+ "#Skitarii": "Cecha frakcji Skitarii Conclaves. W armii oddział dostaje jeszcze jedną z czterech cech: Acquisitor, Expurgator, Vindictor (tylko Loyalist) albo Scourger (tylko Traitor). Jest ona wspólna dla całego detachmentu."
 }
