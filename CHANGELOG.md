@@ -4,6 +4,9 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.25.1 (1 stycznia 2027)
+- Na stronie „O aplikacji” jest link do wsparcia Klubu Gier Bitewnych Pandemonium
+
 ## 0.25.0 (29 grudnia 2026)
 - Nowa armia: Skitarii Conclaves z Journal Tactica „The Steel Hand of Mars”, z czterema cechami i własnymi ilustracjami
 - Skitarii jako sojusznicy, a u Rogue Traders także przez Warrant of the Mechanicum
