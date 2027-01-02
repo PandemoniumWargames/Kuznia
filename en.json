@@ -406,7 +406,7 @@
 "§Prophetic Duellist": "Gambit. After the Focus Roll you may replace its final result with this Model's WP.",
 "§Fortress of the Mind": "Reaction, 1 point, once per Battle. In Step 4 of an enemy Shooting Attack on the Unit, not a Vehicle. Make a Willpower Check for it. If passed, it has a 3+ Invulnerable Save against this attack. If failed, a 5+, and afterwards both Units suffer Perils of the Warp.",
 "§Merciless Strike": "Gambit. First round of a Challenge only. This Model's weapon has Phage (T) in this Strike Step.",
-"§Warrior Pride": "Reaction, 1 point. When the enemy names a Challenger. If its Base WS is lower than that of every Model you could accept with, you can refuse and nobody becomes Disgraced. As the book has it, this ends the whole Challenge Sub-Phase at once.",
+"§Warrior Pride": "Reaction, 1 point. When the enemy names a Challenger. If its Base WS is lower than that of every Model you could accept with, you can refuse and nobody becomes Disgraced. As the book has it, this ends the whole Challenge Sub-Phase at once. ⚠ Note: unclear in the official rules. They do not say whether Challenges in other Combats are lost too. Agree on a reading with your opponent before the game.",
 "§Beseech the Gods": "Gambit. First round of a Challenge only. Make a Willpower Check for this Model. If passed, +1 S and A until the end of the Challenge Sub-Phase. If failed, it takes 1 wound (AP 2, D 1) that no roll can discard.",
 "§Glorious Martyrdom": "Reaction, 1 point, once per Battle. In Step 5 of an enemy Shooting Attack on the Unit. Choose one of your Models to take every wound from this Fire Group. Once it dies, the remaining Hits from that Fire Group are lost.",
 "§I Am Alpharius": "Gambit. First round of a Challenge only. The opponent's Combat Initiative is 1 until the end of the Strike Step.",
@@ -1058,6 +1058,7 @@
 "Ściąga: osobne strony „Gambity” i „Reakcje” ze wszystkimi armiami, także dla jednej wybranej armii": "Rules tab: separate “Gambits” and “Reactions” pages covering all armies, or just one army you pick",
 "Widok bitewny: przyciski „Gambity” i „Reakcje” pokazują tylko to, z czego może skorzystać twoja armia": "Battle view: the “Gambits” and “Reactions” buttons show only what your army can use",
 "Nowe opisy: gambity i reakcje Blackshields, Shattered Legions i Imperialis Militia oraz reakcja Medic!": "New descriptions: Gambits and Reactions of Blackshields, Shattered Legions and Imperialis Militia, and the Medic! Reaction",
+"Wyraźna adnotacja przy zasadach, które są niejednoznaczne w podręczniku (Warrior Pride i Nullify)": "A clear note on rules that are ambiguous in the rulebook (Warrior Pride and Nullify)",
 "pkt": "pts",
 "# pkt": "# pts",
 "+# pkt": "+# pts",
@@ -3025,7 +3026,8 @@
 "Jeśli po odstawieniu obu modeli ich oddziały nie stykają się ze sobą, oba robią Pile-in. Najpierw gracz, którego jest tura.": "If setting both Models aside leaves their Units out of contact, both Units make a Pile-in Move, the Active Player first.",
 "Zaczyna się, gdy rozegrano wszystkie walki. Gracz, którego jest tura, wybiera ich kolejność. Każdą przejdźcie w całości, razem z Aftermath, zanim weźmiecie następną.": "Begins once every Combat has been fought. The Active Player chooses their order. Resolve each one completely, including Aftermath, before the next.",
 "Powrót z Challenge": "Return from Challenges",
-"Najpierw modele, które przeżyły Challenge, wracają do swoich oddziałów we wszystkich walkach.": "First, Models that survived a Challenge rejoin their Units in every Combat."
+"Najpierw modele, które przeżyły Challenge, wracają do swoich oddziałów we wszystkich walkach.": "First, Models that survived a Challenge rejoin their Units in every Combat.",
+"⚠ Uwaga: niejednoznaczne w oficjalnych zasadach. Modyfikator dodany do wyniku rzutu utrudnia test psykerowi z wyższym WP, bo zdaje się go niskim wynikiem. Ustal interpretację z przeciwnikiem przed grą.": "⚠ Note: unclear in the official rules. Adding the modifier to the roll makes the Check harder for a Psyker with higher WP, because low rolls pass. Agree on a reading with your opponent before the game."
 },
 "nazwy": {
 "da": [

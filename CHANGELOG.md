@@ -4,6 +4,9 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.26.1 (2 stycznia 2027)
+- Wyraźna adnotacja przy zasadach, które są niejednoznaczne w podręczniku (Warrior Pride i Nullify)
+
 ## 0.26.0 (2 stycznia 2027)
 - Ściąga: osobne strony „Gambity” i „Reakcje” ze wszystkimi armiami, także dla jednej wybranej armii
 - Widok bitewny: przyciski „Gambity” i „Reakcje” pokazują tylko to, z czego może skorzystać twoja armia
