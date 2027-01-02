@@ -4,6 +4,10 @@ Najnowsza wersja jest na górze. Numer swojej wersji widzisz w aplikacji drobnym
 
 Druga liczba rośnie, gdy dochodzi coś nowego, a trzecia przy samych poprawkach. Wersje do 0.5.0 ponumerowaliśmy później, na podstawie wcześniejszych zmian.
 
+## 0.25.2 (2 stycznia 2027)
+- Ponad 40 opisów zasad, reakcji i gambitów mówi dokładnie, w którym kroku się je deklaruje i kiedy działają
+- Ściąga: poprawiona kolejność w rezerwach, testach morale, Challenge, walce wręcz i Resolution
+
 ## 0.25.1 (1 stycznia 2027)
 - Na stronie „O aplikacji” jest link do wsparcia Klubu Gier Bitewnych Pandemonium
 

@@ -39,7 +39,7 @@
      "kroki": [
       [
        "Reserves Test",
-       "Dla każdego oddziału w Reserves i Aerial Reserves rzuć D6: wchodzi na 3+. Transport i jadący nim oddział mają jeden wspólny test."
+       "Bierz oddziały w Reserves i Aerial Reserves po kolei. Rzuć D6: na 3+ oddział wchodzi od razu, zanim rzucisz za następny. Transport i jadący nim oddział mają jeden wspólny test."
       ],
       [
        "Decyzja",
@@ -204,8 +204,9 @@
       ]
      ],
      "uwagi": [
-      "Testy na Routed zdaje się jako pierwsze. Po niezdanym pozostałe się pomija.",
-      "Na ten sam status oddział zdaje w tej fazie tylko jeden test."
+      "Testy na Routed zdaje się jako pierwsze. Po niezdanym pozostałe się pomija. Kolejność reszty wybiera gracz, którego jest tura.",
+      "Na ten sam status oddział zdaje w tej fazie tylko jeden test. Gdy kilka zasad daje ten sam status, test wybiera gracz, którego jest tura.",
+      "Statusy zaczynają działać na koniec Morale Sub-Phase."
      ]
     }
    ]
@@ -249,7 +250,8 @@
      ],
      "uwagi": [
       "Disordered Charge: bez Set-up Move, bez Volley Attack szarżującego i bez premii za szarżę. Dotyczy oddziału ze Stunned albo Suppressed oraz takiego, który w tej turze wysiadł z transportu.",
-      "Difficult Terrain nie skraca Set-up Move ani Charge Move. Dangerous Terrain Tests zdaje się normalnie."
+      "Difficult Terrain nie skraca Set-up Move ani Charge Move. Dangerous Terrain Tests zdaje się normalnie.",
+      "Jeśli Volley Attacks albo Overwatch zabiją wszystkie modele jednej ze stron, szarża od razu się kończy."
      ]
     },
     {
@@ -259,14 +261,14 @@
      "kroki": [
       [
        "Declare Challenge",
-       "Gracz, którego jest tura, w każdej walce rzuca wyzwanie albo rezygnuje. Jeśli wróg może je przyjąć, ale odmawia, wybrany jego model dostaje Disgraced: WS i LD o połowę mniejsze do końca fazy.",
+       "Gracz, którego jest tura, w każdej walce rzuca wyzwanie albo rezygnuje. Jeśli wróg może je przyjąć, ale odmawia, wybrany jego model dostaje Disgraced: WS i LD o połowę mniejsze do końca fazy. Każdy Challenge rozegrajcie do końca, zanim przejdziecie do następnej walki.",
        [
         "re-heroic"
        ]
       ],
       [
        "Face-Off",
-       "Obaj wybierają po jednym gambicie. W pierwszej rundzie pierwszy wybiera Challenger, w następnych gracz z Challenge Advantage.",
+       "Obaj wybierają po jednym gambicie. W pierwszej rundzie pierwszy wybiera Challenger, w następnych gracz z Challenge Advantage. Gambit pierwszego zaczyna działać, zanim wybierze drugi.",
        [
         "gambity"
        ]
@@ -277,16 +279,17 @@
       ],
       [
        "Strike",
-       "Model z Challenge Advantage atakuje pierwszy i ma +1 A. Potem, jeśli przeżyje, atakuje drugi."
+       "Model z Challenge Advantage atakuje pierwszy i ma +1 A. Rozegrajcie wszystkie jego ataki razem z obroną i stratą W. Potem, jeśli przeżyje, atakuje drugi. Gdy ktoś zginie, od razu przejdźcie do Glory. Jeśli obaj żyją, gracz z Challenge Advantage wybiera: kolejna runda od Face-Off albo Glory."
       ],
       [
        "Glory",
-       "Zabicie przeciwnika daje tyle Combat Resolution, ile miał bazowo W, i +1 za Paragona albo Command. Jeśli obaj żyją, gracz z Challenge Advantage wybiera: kolejna runda od Face-Off albo koniec. Przy końcu wygrywa ten, kto zadał więcej ran, i dostaje tyle punktów, ile ich zadał."
+       "Zabicie przeciwnika daje tyle Combat Resolution, ile miał bazowo W, i +1 za Paragona albo Command. Jeśli obaj żyją, wygrywa ten, kto zadał więcej ran, i dostaje tyle punktów, ile ich zadał."
       ]
      ],
      "uwagi": [
       "Modele z Challenge nie walczą już w Fight Sub-Phase. Wracają do oddziałów na początku Resolution.",
-      "Zginęli obaj albo zadali tyle samo ran: remis bez punktów (errata)."
+      "Zginęli obaj albo zadali tyle samo ran: remis bez punktów (errata).",
+      "Jeśli po odstawieniu obu modeli ich oddziały nie stykają się ze sobą, oba robią Pile-in. Najpierw gracz, którego jest tura."
      ]
     },
     {
@@ -318,7 +321,12 @@
     {
      "n": "Resolution Sub-Phase",
      "str": "271–273",
+     "opis": "Zaczyna się, gdy rozegrano wszystkie walki. Gracz, którego jest tura, wybiera ich kolejność. Każdą przejdźcie w całości, razem z Aftermath, zanim weźmiecie następną.",
      "kroki": [
+      [
+       "Powrót z Challenge",
+       "Najpierw modele, które przeżyły Challenge, wracają do swoich oddziałów we wszystkich walkach."
+      ],
       [
        "Combat Resolution",
        "Policz punkty: 1 za każdy wrogi model zabity w Fight Sub-Phase, 1 za przewagę liczby modeli w tej walce, do tego punkty z Challenge, ekwipunku i zasad."
@@ -333,7 +341,7 @@
       ],
       [
        "Aftermath",
-       "Najpierw przegrany, potem zwycięzca wybiera opcję dla każdego swojego oddziału. Przy remisie kolejność ustala gracz, którego jest tura.",
+       "Przegrany podaje opcje dla wszystkich swoich oddziałów, dopiero potem wybiera zwycięzca. Przy remisie kolejność ustala gracz, którego jest tura.",
        [
         "aftermath"
        ]
@@ -788,15 +796,15 @@
     ],
     [
      "Trafienie",
-     "Twoje WS przeciw WS większości modeli celu. Przy remisie liczy się wyższe."
+     "Najpierw trafienia dla wszystkich Strike Groups, dopiero potem zranienia. Twoje WS przeciw WS większości modeli celu. Przy remisie liczy się wyższe."
     ],
     [
      "Zranienie",
-     "S przeciw T większości modeli celu. Pojazdy: D6 + S przeciw Rear Armour."
+     "Też dla wszystkich Strike Groups, zanim zacznie się obrona. S przeciw T większości modeli celu. Pojazdy: D6 + S przeciw Rear Armour."
     ],
     [
      "Wybór celu",
-     "Obrońca wybiera model. Najpierw ranny, chyba że ma Command."
+     "Bierz Strike Groups po jednej. Najpierw te, które trafiły oddziały gracza, którego jest tura, potem te, które trafiły przeciwnika. Obrońca wybiera model. Najpierw ranny, chyba że ma Command."
     ],
     [
      "Obrona",
